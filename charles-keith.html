@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHARLES &amp; KEITH Homepage Replica | Panchaporn</title>
+  <meta name="description" content="CHARLES &amp; KEITH Homepage Replica: Recreating a responsive e-commerce storefront with dynamic interactive capabilities — a front-end web development project by Panchaporn." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans+Thai:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="project-page charles-keith" data-theme="amber">
+
+  <!-- ===== Top Navbar ===== -->
+  <header class="navbar">
+    <a href="index.html#projects" class="nav-back" aria-label="Back to projects">&lt;<span class="nav-back-text"> Back</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects" class="active">Projects</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <a href="images/resume.pdf" class="btn-resume" target="_blank" rel="noopener">
+      My Resume
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </header>
+
+  <main class="project-wrap">
+
+    <!-- ===== Hero ===== -->
+    <section class="project-hero" aria-labelledby="project-title" data-reveal>
+      <p class="project-tag"><strong>PROJECT</strong> <span>&bull; Front-end Web</span></p>
+
+      <div class="project-card">
+        <div class="project-head">
+          <h1 id="project-title">CHARLES &amp; KEITH Homepage Replica</h1>
+          <p class="project-sub">Recreating a responsive e-commerce storefront with dynamic interactive capabilities</p>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Project Type</dt>
+            <dd>Pair Project</dd>
+          </div>
+          <div class="meta-item">
+            <dt>My Role</dt>
+            <dd>Front-end Developer</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Time</dt>
+            <dd>October 2025</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Platform</dt>
+            <dd>Responsive Web</dd>
+          </div>
+          <div class="meta-item meta-wide">
+            <dt>Tools</dt>
+            <dd>HTML5, CSS3, JavaScript, Swiper.js, Bootstrap 5</dd>
+          </div>
+        </dl>
+
+        <div class="hero-banner" data-label="assets/charles-keith/cover.png" data-lb-group>
+          <img src="assets/charles-keith/cover.png" alt="CHARLES &amp; KEITH Homepage Replica cover"
+               onerror="this.remove()" />
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://charles-keith-shop.vercel.app/" class="btn-pill btn-site" target="_blank" rel="noopener noreferrer">
+            View Website
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section nav (1-4) ===== -->
+    <nav class="section-nav" aria-label="Project sections" data-reveal>
+      <a href="#objective" class="active">1. Tech Stack &amp; Objective</a>
+      <a href="#key-features">2. Key Features Implemented</a>
+      <a href="#responsive">3. Responsive</a>
+      <a href="#challenges">4. Challenges &amp; Solutions</a>
+    </nav>
+
+    <!-- ===== Section 1: Tech Stack & Objective ===== -->
+    <section id="objective" class="panel" aria-labelledby="objective-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h2 id="objective-title">Tech Stack &amp; Objective</h2>
+      </div>
+
+      <div class="ps-grid">
+        <div class="box box-problem">
+          <h3>Project Objective</h3>
+          <ul>
+            <li>
+              <strong>โปรเจกต์พัฒนาเว็บไซต์ฝั่ง Front-end:</strong>
+              <span>ถอดแบบโครงสร้างเลย์เอาต์ องค์ประกอบ UI และรูปแบบการใช้งานจากหน้าแรกของเว็บไซต์ McShop แล้วนำมาประยุกต์จัดวางเนื้อหา รูปภาพ และข้อมูลสินค้าจากแบรนด์ CHARLES &amp; KEITH</span>
+            </li>
+            <li>
+              <strong>เพื่อฝึกทักษะการพัฒนาเว็บไซต์:</strong>
+              <span>ใช้ HTML, CSS และ JavaScript พร้อมสร้างฟังก์ชันโต้ตอบและรองรับการแสดงผลบน Desktop และ Mobile แปลงงานดีไซน์ที่ซับซ้อนให้กลายเป็นโค้ดที่ใช้งานได้จริง</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box box-solution">
+          <h3>Tech Stack</h3>
+          <ul>
+            <li>
+              <strong>Core Web Technologies:</strong>
+              <span>HTML5 (Semantic Structure), CSS3 (Flexbox, CSS Grid, Media Queries, CSS Variables), Vanilla JavaScript (DOM Manipulation &amp; Event Handling)</span>
+            </li>
+            <li>
+              <strong>Libraries &amp; Assets:</strong>
+              <span>Swiper.js v11 (Carousel &amp; Touch Slider), Bootstrap 5 CSS, Google Fonts (Kanit, Pacifico)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ck-walk">
+        <h3 class="ck-walk-title">CHARLES &amp; KEITH Homepage — System Walkthrough</h3>
+        <div class="ck-video" data-label="Video Preview">
+          <video controls muted playsinline preload="metadata" poster="assets/charles-keith/walkthrough-poster.jpg" onerror="this.remove()">
+            <source src="assets/charles-keith/walkthrough.mp4" type="video/mp4" onerror="this.parentElement.remove()" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 2: Key Features Implemented ===== -->
+    <section id="key-features" class="panel panel-feat" aria-labelledby="features-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h2 id="features-title">Key Features Implemented</h2>
+      </div>
+
+      <div class="feat-tabs" role="tablist" aria-label="Key features">
+        <button type="button" role="tab" id="feat-tab-1" class="feat-tab is-active" aria-selected="true" aria-controls="feat-panel-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4Z"/></svg></span>
+          <span class="feat-txt"><b>Feature 1</b><small>Navbar &amp; Drawer</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-2" class="feat-tab" aria-selected="false" aria-controls="feat-panel-2" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>
+          <span class="feat-txt"><b>Feature 2</b><small>Dynamic Color Swatch</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-3" class="feat-tab" aria-selected="false" aria-controls="feat-panel-3" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span>
+          <span class="feat-txt"><b>Feature 3</b><small>Product Carousels</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-4" class="feat-tab" aria-selected="false" aria-controls="feat-panel-4" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5M13 17l5-5-5-5"/></svg></span>
+          <span class="feat-txt"><b>Feature 4</b><small>Style Gallery Dots</small></span>
+        </button>
+      </div>
+
+      <div class="feat-card">
+        <!-- Feature 1 -->
+        <div role="tabpanel" id="feat-panel-1" class="step-panel" aria-labelledby="feat-tab-1">
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 1 — Responsive Navbar &amp; Mobile Drawer</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>Desktop Mega Menu:</b> แถบนำทางจัดหมวดหมู่พร้อม Hover Dropdown แยกหมวดสินค้า CHARLES &amp; KEITH 4 คอลัมน์ด้วย Flexbox</li>
+                <li><b>Mobile Slide-in Drawer:</b> เมื่อกดปุ่ม Hamburger เปิดเมนูสไลด์ขึ้นจากด้านข้างพร้อมปุ่มปิด และล็อกการเลื่อนหน้าจอพื้นหลัง</li>
+                <li><b>Mobile Quick Tabs:</b> แถบแท็บเมนูหมวดหมู่รองเฉพาะหน้าจอมือถือ พร้อมสลับสถานะ Active เมื่อกดเลือก</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>CSS Grid &amp; Flexbox</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Interactive Navigation</li>
+              </ul>
+            </div>
+            <div class="feat-media is-overlap" data-lb-group>
+              <div class="feat-shot" data-label="f1-1"><img src="assets/charles-keith/f1-1.png" alt="Feature 1 — Desktop Mega Menu" loading="lazy" onerror="this.remove()" /></div>
+              <div class="feat-shot" data-label="f1-2"><img src="assets/charles-keith/f1-2.png" alt="Feature 1 — Mobile Drawer" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div role="tabpanel" id="feat-panel-2" class="step-panel" aria-labelledby="feat-tab-2" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 2 — Dynamic Color Swatch</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>สลับภาพสินค้าตามสีทันที:</b> เขียน JavaScript ฟังก์ชัน changeImage() ระบุการ์ดที่ถูกคลิกและเปลี่ยนภาพสินค้าตามจุดสีที่เลือก</li>
+                <li><b>จัดการสถานะ Active แยกการ์ด:</b> อัปเดตคลาส .active เฉพาะจุดสีในกล่องสินค้านั้นๆ ไม่กระทบการ์ดอื่นในแถวเดียวกัน</li>
+                <li><b>รองรับครบ 14 รายการ:</b> ใช้ฟังก์ชันเดียวครอบคลุมทั้งโซนสินค้าขายดีและสินค้าใหม่</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>DOM Manipulation</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reusable JS Function</li>
+              </ul>
+            </div>
+            <div class="feat-media is-pair" data-lb-group>
+              <div class="feat-shot" data-label="f2-1"><img src="assets/charles-keith/f2-1.png" alt="Feature 2 — Color Swatch Option 1" loading="lazy" onerror="this.remove()" /></div>
+              <div class="feat-shot" data-label="f2-2"><img src="assets/charles-keith/f2-2.png" alt="Feature 2 — Color Swatch Option 2" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div role="tabpanel" id="feat-panel-3" class="step-panel" aria-labelledby="feat-tab-3" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 3 — Multi-Instance Carousels &amp; Scrollbar</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>Hero Banner Autoplay:</b> แบนเนอร์หลักด้วย Swiper.js รองรับวนลูปอัตโนมัติ ปุ่มลูกศรกำหนดเอง และจุด Pagination</li>
+                <li><b>Product Sliders พร้อม Scrollbar:</b> เลื่อนสินค้าอิสระ รองรับการลากแถบ Scrollbar</li>
+                <li><b>Responsive Breakpoints:</b> ปรับจำนวนสินค้าต่อแถวอัตโนมัติ (Desktop 5 / Tablet 3 / Mobile 2 ชิ้น)</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Swiper.js Integration</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Touch &amp; Drag UX</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot" data-label="f3"><img src="assets/charles-keith/f3.png" alt="Feature 3 — Multi-Instance Carousels and Scrollbar" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div role="tabpanel" id="feat-panel-4" class="step-panel" aria-labelledby="feat-tab-4" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 4 — Style Gallery with Custom Synced Dots</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>สร้างจุดนำทาง 10 จุด:</b> เขียน JS สร้าง Custom Pagination Dots สำหรับ Style Gallery ตามโครงสร้างต้นแบบ</li>
+                <li><b>ซิงก์ตำแหน่งสไลด์อัตโนมัติ:</b> คำนวณ realIndex ผ่านฟังก์ชัน updateDots ให้จุด Active ขยับตรงกับภาพและคลิกข้ามสไลด์ได้จริง</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom JS Logic</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dynamic State Sync</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot" data-label="f4"><img src="assets/charles-keith/f4.png" alt="Feature 4 — Style Gallery with Custom Synced Dots" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 3: Responsive ===== -->
+    <section id="responsive" class="panel" aria-labelledby="responsive-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h2 id="responsive-title">Responsive</h2>
+      </div>
+
+      <div class="ck-resp-tabs" role="tablist" aria-label="Responsive breakpoints">
+        <button type="button" role="tab" id="resp-tab-1" class="ck-resp-tab is-active" aria-selected="true" aria-controls="resp-panel-1">Desktop (&gt; 1200px)</button>
+        <button type="button" role="tab" id="resp-tab-2" class="ck-resp-tab" aria-selected="false" aria-controls="resp-panel-2" tabindex="-1">Tablet (768px – 1199px)</button>
+        <button type="button" role="tab" id="resp-tab-3" class="ck-resp-tab" aria-selected="false" aria-controls="resp-panel-3" tabindex="-1">Mobile (&le; 767px)</button>
+      </div>
+
+      <!-- Panel 1: Desktop (> 1200px) -->
+      <div role="tabpanel" id="resp-panel-1" class="step-panel" aria-labelledby="resp-tab-1">
+        <div class="ck-resp-grid" data-lb-group>
+          <div class="ck-resp-card">
+            <h3>Navbar</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="desktop-navbar"><img src="assets/charles-keith/resp-desktop-navbar.png" alt="Desktop Navbar" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">แถวเดียว (Logo + Mega Menu + Icons + ปุ่มภาษา)</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Category Grid</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="desktop-category"><img src="assets/charles-keith/resp-desktop-category.png" alt="Desktop Category Grid" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">6 คอลัมน์ (2 แถว)</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Product Sliders</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="desktop-sliders"><img src="assets/charles-keith/resp-desktop-sliders.png" alt="Desktop Product Sliders" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">5 สินค้าต่อแถว + Scrollbar</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Footer</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="desktop-footer"><img src="assets/charles-keith/resp-desktop-footer.png" alt="Desktop Footer" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">4 คอลัมน์ + แถบลิขสิทธิ์</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Tablet (768px – 1199px) -->
+      <div role="tabpanel" id="resp-panel-2" class="step-panel" aria-labelledby="resp-tab-2" hidden>
+        <div class="ck-resp-grid" data-lb-group>
+          <div class="ck-resp-card">
+            <h3>Navbar</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="tablet-navbar"><img src="assets/charles-keith/resp-tablet-navbar.png" alt="Tablet Navbar" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">ปรับเป็น Grid 2 แถว (&le; 992px) ซ่อน Mega Menu เปิดใช้ Drawer</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Category Grid</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="tablet-category"><img src="assets/charles-keith/resp-tablet-category.png" alt="Tablet Category Grid" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">4 คอลัมน์ (3 แถว)</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Product Sliders</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="tablet-sliders"><img src="assets/charles-keith/resp-tablet-sliders.png" alt="Tablet Product Sliders" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">3 คอลัมน์ปรับสัดส่วนกรอบ</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Footer</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="tablet-footer"><img src="assets/charles-keith/resp-tablet-footer.png" alt="Tablet Footer" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">3 คอลัมน์</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Mobile (<= 767px) -->
+      <div role="tabpanel" id="resp-panel-3" class="step-panel" aria-labelledby="resp-tab-3" hidden>
+        <div class="ck-resp-grid" data-lb-group>
+          <div class="ck-resp-card">
+            <h3>Navbar</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="mobile-navbar"><img src="assets/charles-keith/resp-mobile-navbar.png" alt="Mobile Navbar" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">ปุ่ม Hamburger + Logo + Icons และแถบ Mobile Tabs ด้านล่าง</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Category Grid</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="mobile-category"><img src="assets/charles-keith/resp-mobile-category.png" alt="Mobile Category Grid" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">4 คอลัมน์ พร้อมย่อขนาดภาพ</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Product Sliders</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="mobile-sliders"><img src="assets/charles-keith/resp-mobile-sliders.png" alt="Mobile Product Sliders" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">2 สินค้าต่อแถว + Scrollbar</p>
+          </div>
+          <div class="ck-resp-card">
+            <h3>Footer</h3>
+            <div class="ck-resp-hr" aria-hidden="true"></div>
+            <div class="ver-img" data-label="mobile-footer"><img src="assets/charles-keith/resp-mobile-footer.png" alt="Mobile Footer" loading="lazy" onerror="this.remove()" /></div>
+            <p class="ck-resp-desc">1 คอลัมน์ชิดซ้ายทั้งหมด</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 4: Challenges & Solutions ===== -->
+    <section id="challenges" class="panel panel-out" aria-labelledby="challenges-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">4</span>
+        <h2 id="challenges-title">Challenges &amp; Solutions</h2>
+      </div>
+
+      <div class="ck-cs-list">
+        <!-- Card 1 -->
+        <article class="ck-cs-card" data-reveal>
+          <span class="ck-cs-badge">Responsive Layout</span>
+          <div class="ck-cs-row">
+            <div class="ck-challenge">
+              <h4>Challenges</h4>
+              <p>ปรับองค์ประกอบซับซ้อน (Mega Menu, แถบสไลด์สินค้า, ตารางหมวดหมู่) ให้ยืดหยุ่นจาก Desktop สู่ Mobile โดยไม่พังและไม่ล้นจอแนวนอนถือเป็นจุดที่ท้าทายที่สุดของโปรเจกต์</p>
+            </div>
+            <div class="ck-cs-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </div>
+            <div class="ck-solution">
+              <h4>Solutions</h4>
+              <ul>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>ใช้ CSS Grid, Flexbox &amp; Media Queries</strong> ปรับจำนวนคอลัมน์และขนาดภาพตามขนาดจอ</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>แปลง Mega Menu เป็น <strong>Mobile Drawer</strong> บนหน้าจอเล็ก</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>ควบคุม overflow-x</strong> เพื่อป้องกันปัญหาหน้าจอล้นแนวนอน</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="ck-cs-card" data-reveal>
+          <span class="ck-cs-badge">JavaScript Interaction</span>
+          <div class="ck-cs-row">
+            <div class="ck-challenge">
+              <h4>Challenges</h4>
+              <p>การสร้างฟังก์ชันโต้ตอบต้องจัดการ DOM และ Event ให้ทำงานสัมพันธ์กับองค์ประกอบบนหน้าเว็บ รวมถึงการทำงานร่วมกับ Swiper.js</p>
+            </div>
+            <div class="ck-cs-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </div>
+            <div class="ck-solution">
+              <h4>Solutions</h4>
+              <ul>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>แยกขอบเขตด้วยชื่อ Class เฉพาะ</strong>ของแต่ละโมดูลไม่ให้สคริปต์ชนกัน</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>คุมเปลี่ยนรูปสินค้าตามสี (changeImage), <strong>เปิด-ปิด Drawer พร้อม Lock Scroll</strong> และสลับแท็บมือถือ</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>คำนวณ realIndex</strong> เพื่อซิงก์จุด Custom Pagination ให้ตรงกับสถานะ Swiper.js</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="ck-cs-card" data-reveal>
+          <span class="ck-cs-badge">UI Implementation</span>
+          <div class="ck-cs-row">
+            <div class="ck-challenge">
+              <h4>Challenges</h4>
+              <p>นำโครงสร้างจาก Mc Shop มาประยุกต์กับสินค้า CHARLES &amp; KEITH (กระเป๋า รองเท้า แอกเซสซอรี) ที่สัดส่วนภาพต่างกัน แต่ต้องคุมจังหวะให้เนียนใกล้เคียงต้นฉบับ</p>
+            </div>
+            <div class="ck-cs-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </div>
+            <div class="ck-solution">
+              <h4>Solutions</h4>
+              <ul>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>วางโครงสร้างแต่ละ Section ด้วย <strong>CSS Grid &amp; Flexbox ให้สม่ำเสมอ</strong></span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>ล็อกกรอบภาพสินค้าไม่ให้บิดเบี้ยว</strong>ด้วย aspect-ratio: 3/4 และ object-fit: cover</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>จัดลำดับสายตา ชื่อสินค้า &rarr; ราคาเดิม/พิเศษ &rarr; จุดเลือกสี <strong>ให้เป็นมาตรฐานทั้งหน้า</strong></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Next & Previous Project ===== -->
+    <nav class="next-project" aria-label="Project navigation">
+      <div class="next-bar">
+        <span class="next-label">Open Next Folder</span>
+        <a href="#" class="next-top">Back To Top
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+      <a href="geohide-magazine.html" class="next-card" data-theme="tan">
+        <div class="next-text">
+          <h3>GEOHIDE Magazine</h3>
+          <p>Exploring geometric forms through visual storytelling in architecture, fashion, and nature</p>
+        </div>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </span>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+
+      <div class="prev-bar">
+        <span class="next-label">Open Previous Folder</span>
+      </div>
+      <a href="kiosk-wayfinding.html" class="next-card is-prev" data-theme="periwinkle" data-reveal>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+        </span>
+        <div class="next-text">
+          <h3>Kiosk Wayfinding</h3>
+          <p>Simplifying indoor building navigation through an intuitive touchscreen interface</p>
+        </div>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo">Panchaporn<span>.</span></a>
+        <p class="footer-tagline">Always open to new opportunities in UX/UI and Web Design.</p>
+
+        <div class="footer-actions">
+          <div class="email-pill">
+            <span id="email-text">panchaporn0611@gmail.com</span>
+            <button type="button" class="copy-btn" id="copy-email">Copy</button>
+          </div>
+          <a href="images/resume.pdf" class="btn-outline" target="_blank" rel="noopener">
+            My Resume
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About Me</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Panchaporn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="tq-lightbox" id="tq-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="tq-lb-btn tq-lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button type="button" class="tq-lb-btn tq-lb-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img class="tq-lb-img" src="" alt="" />
+    <button type="button" class="tq-lb-btn tq-lb-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <span class="tq-lb-count" aria-live="polite"></span>
+  </div>
+
+  <script src="project.js" defer></script>
+</body>
+</html>

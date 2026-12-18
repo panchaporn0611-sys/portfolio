@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptPlan | Panchaporn</title>
+  <meta name="description" content="PromptPlan: Turning natural-language requests into structured schedules with AI — a UX/UI and web design case study by Panchaporn." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans+Thai:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS ทั้งเว็บอยู่ใน style.css ไฟล์เดียว (ทั้งหน้า Home และหน้าโปรเจกต์) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="project-page promptplan" data-theme="mint">
+
+  <!-- ===== Top Navbar ===== -->
+  <header class="navbar">
+    <a href="index.html#projects" class="nav-back" aria-label="Back to projects">&lt;<span class="nav-back-text"> Back</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="index.html#projects" class="active">Projects</a>
+  <a href="about.html">About Me</a>
+</nav>
+    <a href="images/resume.pdf" class="btn-resume" target="_blank" rel="noopener">
+      My Resume
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </header>
+
+  <main class="project-wrap">
+
+    <!-- ===== Hero ===== -->
+    <section class="project-hero" aria-labelledby="project-title" data-reveal>
+      <p class="project-tag"><strong>PROJECT</strong> <span>&bull; Web Application</span></p>
+
+      <div class="project-card">
+        <div class="project-head">
+          <h1 id="project-title">PromptPlan</h1>
+          <p class="project-sub">Turning natural-language requests into structured schedules with AI</p>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Project Type</dt>
+            <dd>Team Project</dd>
+          </div>
+          <div class="meta-item">
+            <dt>My Role</dt>
+            <dd>UX/UI Design &amp; Web Designer</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Time</dt>
+            <dd>September 2026</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Platform</dt>
+            <dd>Web Application</dd>
+          </div>
+          <div class="meta-item meta-wide">
+            <dt>Tools</dt>
+            <dd>Figma (Prototype) &amp; React, Firebase, Gemini API (Development)</dd>
+          </div>
+        </dl>
+
+        <!-- TODO: ใส่ภาพ Banner จริงที่ images/hero-banner.png (สัดส่วนประมาณ 1190 x 675) -->
+        <div class="hero-banner" data-label="images/hero-banner.png" data-lb-group>
+          <img src="images/hero-banner.png" alt="PromptPlan — Natural Language Task Auto-Scheduler banner"
+               onerror="this.remove()" />
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://hosguard.web.app/" class="btn-pill btn-site" target="_blank" rel="noopener noreferrer">
+            View Website
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <!-- TODO: ใส่ลิงก์ Figma Prototype จริงแทน # -->
+          <a href="https://www.figma.com/design/Lc8n22wN097NatloegrGXT/test?node-id=19-2&t=u95ev0wkWSJugtxN-1" class="btn-pill btn-proto" target="_blank" rel="noopener noreferrer">
+            View Prototype
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section nav (1-4) — เลื่อนไปตามหน้า ไม่ตรึงบนจอ ===== -->
+    <nav class="section-nav" aria-label="Project sections" data-reveal>
+      <a href="#overview" class="active">1. Project Overview</a>
+      <a href="#design-process">2. Design Process</a>
+      <a href="#key-features">3. Key Features &amp; UX Decisions</a>
+      <a href="#outcomes">4. Outcomes &amp; What I Learned</a>
+    </nav>
+
+    <!-- ===== Section 1: Project Overview ===== -->
+    <section id="overview" class="panel" aria-labelledby="overview-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h2 id="overview-title">Project Overview</h2>
+      </div>
+
+      <p class="lead">
+        <span class="brand">PromptPlan</span> คือ เว็บแอปพลิเคชันที่ช่วยให้ผู้ใช้เปลี่ยนเป้าหมายหรือสิ่งที่ต้องการทำให้กลายเป็นรายการงานย่อย
+        พร้อมจัดตารางเวลาโดยอัตโนมัติผ่าน AI เพื่อช่วยลดภาระในการวางแผนและทำให้การจัดการงานเป็นเรื่องง่ายขึ้น
+      </p>
+
+      <div class="ps-grid">
+        <div class="box box-problem">
+          <h3>The Problem</h3>
+          <ul>
+            <li>
+              <strong>Planning Paralysis:</strong>
+              <span>แตกเป้าหมายใหญ่เป็นงานย่อยไม่เป็น จนนำไปสู่การผัดวันประกันพรุ่ง</span>
+            </li>
+            <li>
+              <strong>Tool Friction:</strong>
+              <span>แอปทั่วไปซับซ้อน "แค่ช่วยจด แต่ไม่ช่วยคิด"</span>
+            </li>
+            <li>
+              <strong>High Cognitive Load:</strong>
+              <span>จัดลำดับความสำคัญและกะเวลายาก เกิดภาระทางสมองและภาวะหมดไฟเมื่อตารางพัง</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box box-solution">
+          <h3>The Solution</h3>
+          <ul>
+            <li>
+              <strong>AI Task Breakdown:</strong>
+              <span>พิมพ์เป้าหมายด้วยภาษาทั่วไป ให้ AI แตกงานย่อยและจัดเวลาให้ทันที</span>
+            </li>
+            <li>
+              <strong>Smart Monitoring:</strong>
+              <span>แสดงงานโฟกัสประจำวัน (Today's Focus) พร้อมตรวจจับงานเสี่ยงล่าช้าและเลื่อนตารางอัตโนมัติ</span>
+            </li>
+            <li>
+              <strong>Supportive Feedback:</strong>
+              <span>สร้างแรงจูงใจด้วยระบบ Gamification (XP, Level, Streak, Heatmap)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 2: Design Process ===== -->
+    <section id="design-process" class="panel panel-design" aria-labelledby="design-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h2 id="design-title">Design Process</h2>
+      </div>
+
+      <!-- Step tabs (01-05) -->
+      <div class="step-tabs" role="tablist" aria-label="Design process steps">
+        <button type="button" role="tab" id="step-tab-1" class="step-tab is-active" aria-selected="true"  aria-controls="step-panel-1">Step 1 — User Research</button>
+        <button type="button" role="tab" id="step-tab-2" class="step-tab" aria-selected="false" aria-controls="step-panel-2" tabindex="-1">Step 2 — Define</button>
+        <button type="button" role="tab" id="step-tab-3" class="step-tab" aria-selected="false" aria-controls="step-panel-3" tabindex="-1">Step 3 — Ideate &amp; Design</button>
+        <button type="button" role="tab" id="step-tab-4" class="step-tab" aria-selected="false" aria-controls="step-panel-4" tabindex="-1">Step 4 — Test</button>
+        <button type="button" role="tab" id="step-tab-5" class="step-tab" aria-selected="false" aria-controls="step-panel-5" tabindex="-1">Step 5 — Handoff</button>
+      </div>
+
+      <div class="step-card">
+
+        <!-- ---------- Step 01: User Research ---------- -->
+        <div role="tabpanel" id="step-panel-1" class="step-panel" aria-labelledby="step-tab-1">
+          <span class="step-badge">User Research</span>
+          <p class="step-desc">สัมภาษณ์ผู้ใช้งานจริงเพื่อศึกษาพฤติกรรมการวางแผน การจัดลำดับงาน และปัญหาที่พบในการจัดการเวลา</p>
+
+          <div class="step-cols split-a">
+            <div class="col-left">
+              <h3 class="step-h">Research Activities</h3>
+              <ul class="dot-list">
+                <li>User Interviews</li>
+                <li>Persona Development</li>
+                <li>User Journey Mapping</li>
+                <li>Pain Point Analysis</li>
+              </ul>
+              <div class="btn-stack">
+                <a href="images/personas.pdf" class="btn-pill btn-sm btn-site" target="_blank" rel="noopener noreferrer">
+                  View Personas
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </a>
+                <a href="images/user-journey-map.pdf" class="btn-pill btn-sm btn-site" target="_blank" rel="noopener noreferrer">
+                  View User Journey Map
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-right">
+              <h3 class="step-h">Personas</h3>
+              <p class="persona-intro">สร้าง Persona 2 กลุ่มเพื่อเป็นตัวแทนผู้ใช้ที่มีบริบทแตกต่างกัน</p>
+              <div class="persona-row">
+                <div class="persona">
+                  <p class="persona-name">คุณมิว อายุ 24 ปี</p>
+                  <!-- TODO: ใส่รูปจริงที่ images/persona-mew.png (รูปสี่เหลี่ยมจัตุรัสจะพอดีวงกลมที่สุด) — ถ้ายังไม่มีรูปจะแสดงไอคอนแทน -->
+                  <span class="avatar">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                    <img src="images/persona-mew.png" alt="คุณมิว" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <p class="persona-role">พนักงานขายออนไลน์</p>
+                </div>
+                <div class="persona">
+                  <p class="persona-name">คุณบีม อายุ 20 ปี</p>
+                  <!-- TODO: ใส่รูปจริงที่ images/persona-beam.png -->
+                  <span class="avatar">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                    <img src="images/persona-beam.png" alt="คุณบีม" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <p class="persona-role">นักศึกษาปริญญาตรี</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 02: Define ---------- -->
+        <div role="tabpanel" id="step-panel-2" class="step-panel" aria-labelledby="step-tab-2" hidden>
+          <span class="step-badge">Define</span>
+
+          <p class="step-desc">นำข้อมูลจากการสัมภาษณ์และ User Journey Map มาวิเคราะห์ เพื่อระบุปัญหาหลักที่ผู้ใช้พบ</p>
+
+          <div class="def-body">
+            <h3 class="step-h">Key Insights</h3>
+            <div class="def-cards">
+              <div class="def-card">
+                <h4>Burnout &amp; Overwhelmed</h4>
+                <p>เหนื่อยล้าจากการจัดการหลายงานพร้อมกัน</p>
+              </div>
+              <div class="def-card">
+                <h4>Planning Paralysis</h4>
+                <p>ไม่รู้ว่าจะเริ่มต้นหรือแบ่งเป้าหมายเป็นงานย่อยอย่างไร</p>
+              </div>
+              <div class="def-card">
+                <h4>The Tool Problem</h4>
+                <p>เครื่องมือช่วยจดบันทึก แต่ไม่ช่วยวางแผน</p>
+              </div>
+            </div>
+
+            <h3 class="step-h def-opp-h">Design Opportunities</h3>
+            <ul class="dot-list sm def-opps">
+              <li>Natural Language Input</li>
+              <li>AI Task Breakdown &amp; Time Estimation</li>
+              <li>Smart Auto-Scheduling</li>
+              <li>Dynamic Rescheduling</li>
+              <li>Progress Visualization</li>
+              <li>Gentle Reminders</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ---------- Step 03: Ideate & Design (carousel) ---------- -->
+        <div role="tabpanel" id="step-panel-3" class="step-panel" aria-labelledby="step-tab-3" hidden>
+          <span class="step-badge">Ideate &amp; Design</span>
+          <p class="step-desc">นำ Design Opportunities มาพัฒนาเป็นโครงสร้างหน้าจอ โดยออกแบบ Moodboard โทนสีสงบเป็นมิตร (เขียว-ฟ้า-ขาว) และสร้าง Interactive Prototype ใน Figma</p>
+
+          <div class="indent">
+            <!-- TODO: ใส่ลิงก์ Figma Prototype จริงแทน # -->
+            <a href="https://www.figma.com/design/Lc8n22wN097NatloegrGXT/test?node-id=19-2&t=u95ev0wkWSJugtxN-1" class="btn-pill btn-sm btn-proto" target="_blank" rel="noopener noreferrer">
+              View Prototype
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+
+          <!-- Carousel: 10 ภาพ — ลูกศรซ้าย/ขวา, เลื่อนด้วยนิ้ว/ทัชแพด/เมาส์ลาก, แถบ scroll ด้านล่าง -->
+          <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Prototype screens">
+            <button type="button" class="car-arrow car-prev" aria-label="Previous images">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+
+            <div class="car-track" tabindex="0" role="region" aria-label="Prototype images, scrollable" data-lb-group>
+              <!-- TODO: ใส่รูปจริง images/proto-1.png ถึง proto-10.png -->
+              <div class="slide" data-label="ภาพ Prototype 1"><img src="images/proto-1.png" alt="PromptPlan prototype screen 1" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 2"><img src="images/proto-2.png" alt="PromptPlan prototype screen 2" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 3"><img src="images/proto-3.png" alt="PromptPlan prototype screen 3" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 4"><img src="images/proto-4.png" alt="PromptPlan prototype screen 4" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 5"><img src="images/proto-5.png" alt="PromptPlan prototype screen 5" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 6"><img src="images/proto-6.png" alt="PromptPlan prototype screen 6" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 7"><img src="images/proto-7.png" alt="PromptPlan prototype screen 7" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 8"><img src="images/proto-8.png" alt="PromptPlan prototype screen 8" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 9"><img src="images/proto-9.png" alt="PromptPlan prototype screen 9" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="ภาพ Prototype 10"><img src="images/proto-10.png" alt="PromptPlan prototype screen 10" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+
+            <button type="button" class="car-arrow car-next" aria-label="Next images">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+
+            <div class="car-bar" aria-hidden="true"><span class="car-thumb"></span></div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 04: Test (pill tabs: Usability / SUS / A/B) ---------- -->
+        <div role="tabpanel" id="step-panel-4" class="step-panel" aria-labelledby="step-tab-4" hidden>
+          <span class="step-badge">Test</span>
+          <p class="step-desc">ทำ Usability Testing ใน 6 ภารกิจ พร้อมประเมินความพึงพอใจด้วย SUS และทำ A/B Testing (เวอร์ชัน A vs B) เพื่อวัดผลและปรับปรุงประสบการณ์ใช้งานจริง</p>
+
+          <div class="test-tabs" role="tablist" aria-label="Testing methods">
+            <button type="button" role="tab" id="test-tab-1" class="test-tab is-active" aria-selected="true" aria-controls="test-panel-1">1. Usability Testing</button>
+            <button type="button" role="tab" id="test-tab-2" class="test-tab" aria-selected="false" aria-controls="test-panel-2" tabindex="-1">2. SUS Questionnaire</button>
+            <button type="button" role="tab" id="test-tab-3" class="test-tab" aria-selected="false" aria-controls="test-panel-3" tabindex="-1">3. A/B Testing</button>
+          </div>
+
+          <!-- Panel 1: Usability Testing -->
+          <div role="tabpanel" id="test-panel-1" class="test-panel step-panel" aria-labelledby="test-tab-1">
+            <div class="test-head">
+              <span class="test-num" aria-hidden="true">1</span>
+              <h4 class="test-title">Usability Testing</h4>
+            </div>
+            <p class="test-text">ทดสอบกับผู้เข้าร่วม 10 คน ผ่าน 6 Tasks เพื่อสังเกตพฤติกรรม ปัญหา และความเข้าใจระหว่างใช้งาน</p>
+            <h5 class="test-kf-title">Key Findings</h5>
+            <div class="test-kf">
+              <div class="test-kf-card">
+                <h6>Page Dashboard</h6>
+                <p>ผู้ใช้ยังไม่เข้าใจข้อมูลและองค์ประกอบบางส่วน อัตราความสำเร็จของภารกิจ 80%</p>
+              </div>
+              <div class="test-kf-card">
+                <h6>Page Reschedule</h6>
+                <p>ผู้ใช้ต้องใช้เวลานานในการหาฟีเจอร์ อัตราความสำเร็จของภารกิจ 80% และมีข้อผิดพลาดเฉลี่ย 6.8 ครั้ง</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: SUS Questionnaire -->
+          <div role="tabpanel" id="test-panel-2" class="test-panel step-panel" aria-labelledby="test-tab-2" hidden>
+            <div class="test-head">
+              <span class="test-num" aria-hidden="true">2</span>
+              <h4 class="test-title">SUS Questionnaire</h4>
+            </div>
+            <p class="test-text">แบบสอบถามประกอบด้วยคำถาม 10 ข้อ เพื่อประเมินการรับรู้ต่อความสามารถในการใช้งานของระบบ ทดสอบกับผู้เข้าร่วมเวอร์ชัน A vs B เวอร์ชันละ 10 คน</p>
+
+            <figure class="sus-chart" role="img" aria-label="กราฟแท่งเปรียบเทียบคะแนน SUS เฉลี่ย: เวอร์ชัน A 68.25 และเวอร์ชัน B 74.00 เพิ่มขึ้น 5.75 คะแนน">
+              <span class="sus-y-title" aria-hidden="true">คะแนนเฉลี่ย</span>
+              <div class="sus-plot" aria-hidden="true">
+                <ul class="sus-ticks">
+                  <li style="--t:80">80</li>
+                  <li style="--t:60">60</li>
+                  <li style="--t:40">40</li>
+                  <li style="--t:20">20</li>
+                  <li style="--t:0">0</li>
+                </ul>
+                <div class="sus-area">
+                  <div class="sus-bar sus-bar-a" style="--v:68.25"><span class="sus-val">68.25</span></div>
+                  <div class="sus-bar sus-bar-b" style="--v:74"><span class="sus-val">74.00</span></div>
+                  <span class="sus-badge">+5.75 คะแนน</span>
+                </div>
+              </div>
+              <div class="sus-xrow" aria-hidden="true">
+                <span class="sus-xlabel">เวอร์ชัน A</span>
+                <span class="sus-xlabel">เวอร์ชัน B</span>
+                <span class="sus-x-title">รูปแบบหน้าจอ</span>
+              </div>
+            </figure>
+          </div>
+
+          <!-- Panel 3: A/B Testing -->
+          <div role="tabpanel" id="test-panel-3" class="test-panel step-panel" aria-labelledby="test-tab-3" hidden>
+            <div class="test-head">
+              <span class="test-num" aria-hidden="true">3</span>
+              <h4 class="test-title">A/B Testing</h4>
+            </div>
+            <p class="test-text">เปรียบเทียบ Version A และ B ใน 4 หน้าจอหลัก สามารถคลิกเลือกแต่ละหน้าจอเพื่อดูรายละเอียดการปรับปรุงผลลัพธ์ และเปรียบเทียบภาพหน้าจอทั้ง 2 เวอร์ชัน</p>
+
+            <!-- A/B sub-tabs -->
+                <div class="ab-tabs" role="tablist" aria-label="A/B tested pages">
+                  <button type="button" role="tab" id="ab-tab-1" class="ab-tab is-active" aria-selected="true" aria-controls="ab-panel-1">
+                    <span class="ab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></span>
+                    <span class="ab-txt"><b>Page Create Project</b><small>ความสำเร็จคงที่ <br>เวลาลดลง</small></span>
+                  </button>
+                  <button type="button" role="tab" id="ab-tab-2" class="ab-tab" aria-selected="false" aria-controls="ab-panel-2" tabindex="-1">
+                    <span class="ab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1" /></svg></span>
+                    <span class="ab-txt"><b>Page Dashboard</b><small>ความสำเร็จ 80% → 100%</small></span>
+                  </button>
+                  <button type="button" role="tab" id="ab-tab-3" class="ab-tab" aria-selected="false" aria-controls="ab-panel-3" tabindex="-1">
+                    <span class="ab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></svg></span>
+                    <span class="ab-txt"><b>Page Reschedule</b><small>ความสำเร็จ 80% → 100%</small></span>
+                  </button>
+                  <button type="button" role="tab" id="ab-tab-4" class="ab-tab" aria-selected="false" aria-controls="ab-panel-4" tabindex="-1">
+                    <span class="ab-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M9 16v-5M12 16V8M15 16v-3" /></svg></span>
+                    <span class="ab-txt"><b>Page Project Overview</b><small>ความสำเร็จคงที่เวลาลดลง</small></span>
+                  </button>
+                </div>
+
+                <!-- TODO: ใส่รูปจริง images/ab-create-a.png, ab-create-b.png, ab-dashboard-a/b.png, ab-reschedule-a/b.png, ab-overview-a/b.png -->
+
+                <!-- 1) Create Project -->
+                <div role="tabpanel" id="ab-panel-1" class="ab-panel" aria-labelledby="ab-tab-1">
+                  <div class="ab-compare" data-lb-group>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version A (Before)</span>
+                      <p class="ver-cap">บังคับสร้างผ่าน AI และไม่มีคำแนะนำ Prompt ที่ชัดเจน</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-create-a.png" alt="Create Project — Version A" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version B (Winner)</span>
+                      <p class="ver-cap">เพิ่มตัวเลือก AI / Manual และปรับรายละเอียดช่องกรอกข้อมูล</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-create-b.png" alt="Create Project — Version B" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                  </div>
+                  <p class="ab-result"><b>ผลลัพธ์จากการทดสอบ:</b> ลดเวลาเฉลี่ยในการสร้างโปรเจกต์จาก 78.5 วินาที เหลือ 45.5 วินาที และลดจำนวนความผิดพลาดเฉลี่ยจาก 2.4 ครั้ง เหลือ 0 ครั้ง</p>
+                </div>
+
+                <!-- 2) Dashboard -->
+                <div role="tabpanel" id="ab-panel-2" class="ab-panel" aria-labelledby="ab-tab-2" hidden>
+                  <div class="ab-compare" data-lb-group>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version A (Before)</span>
+                      <p class="ver-cap">ข้อมูลขาดลำดับและคำอธิบาย</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-dashboard-a.png" alt="Dashboard — Version A" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version B (Winner)</span>
+                      <p class="ver-cap">ปรับ Daily Briefing และเพิ่มคำอธิบายองค์ประกอบ</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-dashboard-b.png" alt="Dashboard — Version B" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                  </div>
+                  <p class="ab-result"><b>ผลลัพธ์จากการทดสอบ:</b> เพิ่มอัตราความสำเร็จจาก 80% เป็น 100% และลดเวลาเฉลี่ยจาก 19.0 เหลือ 17.6 วินาที</p>
+                </div>
+
+                <!-- 3) Reschedule -->
+                <div role="tabpanel" id="ab-panel-3" class="ab-panel" aria-labelledby="ab-tab-3" hidden>
+                  <div class="ab-compare" data-lb-group>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version A (Before)</span>
+                      <p class="ver-cap">แจ้งเตือนด้วยข้อความยาวและอธิบายคำแนะนำไม่ชัดเจน</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-reschedule-a.png" alt="Reschedule — Version A" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version B (Winner)</span>
+                      <p class="ver-cap">เพิ่มคำอธิบายเหตุผลและช่วงเวลาที่แนะนำ</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-reschedule-b.png" alt="Reschedule — Version B" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                  </div>
+                  <p class="ab-result"><b>ผลลัพธ์จากการทดสอบ:</b> เพิ่มอัตราความสำเร็จจาก 80% เป็น 100%, ลดเวลาเฉลี่ยจาก 50.8 เหลือ 38.5 วินาที, ลดจำนวนคลิกเฉลี่ยจาก 10.8 เหลือ 5.2 ครั้ง และลดความผิดพลาดเฉลี่ยจาก 6.8 เหลือ 1 ครั้ง</p>
+                </div>
+
+                <!-- 4) Project Overview -->
+                <div role="tabpanel" id="ab-panel-4" class="ab-panel" aria-labelledby="ab-tab-4" hidden>
+                  <div class="ab-compare" data-lb-group>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version A (Before)</span>
+                      <p class="ver-cap">แสดงเฉพาะ Cards และไม่มีตัวกรอง</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-overview-a.png" alt="Project Overview — Version A" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                    <div class="ver-card">
+                      <span class="ver-badge">Version B (Winner)</span>
+                      <p class="ver-cap">เพิ่ม Cards / Graphs, Filters และ Priority Labels</p>
+                      <div class="ver-img" data-label="ภาพ Prototype"><img src="images/ab-overview-b.png" alt="Project Overview — Version B" loading="lazy" onerror="this.remove()" /></div>
+                    </div>
+                  </div>
+                  <p class="ab-result"><b>ผลลัพธ์จากการทดสอบ:</b> ลดเวลาเฉลี่ยจาก 23.4 เหลือ 21.9 วินาที, ลดจำนวนคลิกเฉลี่ยจาก 3.9 เหลือ 3.4 ครั้ง และลดความผิดพลาดเฉลี่ยจาก 1.9 เหลือ 0.5 ครั้ง</p>
+                </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 05: Handoff ---------- -->
+        <div role="tabpanel" id="step-panel-5" class="step-panel" aria-labelledby="step-tab-5" hidden>
+          <span class="step-badge">Handoff</span>
+          <p class="step-desc">
+            <span class="ln">ส่งมอบ Version B เป็น Final Design ให้ทีม Developer นำไปพัฒนาเป็น Web Application</span>
+            <span class="ln">ประสานงานกับทีมพัฒนาเกี่ยวกับรายละเอียด UI, Interaction และ Design Requirements</span>
+            <span class="ln">เพื่อให้ระบบจริงสอดคล้องกับการออกแบบ</span>
+          </p>
+          <div class="indent btn-row">
+            <a href="https://hosguard.web.app/" class="btn-pill btn-sm btn-site" target="_blank" rel="noopener noreferrer">
+              View Website
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /.step-card -->
+    </section>
+
+    <!-- ===== Section 3: Key Features & UX Decisions ===== -->
+    <section id="key-features" class="panel panel-feat" aria-labelledby="features-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h2 id="features-title">Key Features &amp; UX Decisions</h2>
+      </div>
+
+      <div class="feat-tabs" role="tablist" aria-label="Key features">
+        <button type="button" role="tab" id="feat-tab-1" class="feat-tab is-active" aria-selected="true" aria-controls="feat-panel-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span>
+          <span class="feat-txt"><b>Feature 1</b><small>AI Project Setup</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-2" class="feat-tab" aria-selected="false" aria-controls="feat-panel-2" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg></span>
+          <span class="feat-txt"><b>Feature 2</b><small>Task Breakdown</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-3" class="feat-tab" aria-selected="false" aria-controls="feat-panel-3" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span>
+          <span class="feat-txt"><b>Feature 3</b><small>Daily Dashboard</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-4" class="feat-tab" aria-selected="false" aria-controls="feat-panel-4" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17v.2"/></svg></span>
+          <span class="feat-txt"><b>Feature 4</b><small>Risk & Reschedule</small></span>
+        </button>
+      </div>
+
+      <div class="feat-card">
+        <div role="tabpanel" id="feat-panel-1" class="step-panel" aria-labelledby="feat-tab-1">
+          <div class="feat-grid" data-layout="a">
+            <span class="step-badge feat-head">Feature 1 — AI Project Creation</span>
+            <div class="feat-text">
+                <ul class="feat-desc feat-bullets">
+                  <li><b>ให้อิสระในการเลือก</b> ลดความสับสนตั้งแต่เริ่มให้ผู้ใช้เลือกเองระหว่าง Create with AI และ Create it myself</li>
+                  <li><b>โครงสร้างฟอร์มชัดเจน</b> กรอกง่ายด้วยตัวเลือกสำเร็จรูป ตั้งค่าเวลาและวันทำงานแบบ Flexible เพื่อให้ AI ช่วยจัดการได้สะดวก</li>
+                  <li><b>ยกระดับผลลัพธ์</b> ช่วยให้ผู้ใช้รู้สึกยังควบคุมข้อมูลในระบบได้เอง ขณะเดียวกันก็ช่วยให้ AI ได้รับข้อมูลที่ละเอียดขึ้นในการวางแผน</li>
+                </ul>              
+                <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>User Control &amp; Freedom</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Error Prevention</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot s1" data-label="feature-01-1"><img src="images/feature-01-1.png" alt="Feature 01 UI screen 1" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s2" data-label="feature-01-2"><img src="images/feature-01-2.png" alt="Feature 01 UI screen 2" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s3" data-label="feature-01-3"><img src="images/feature-01-3.png" alt="Feature 01 UI screen 3" loading="lazy" onerror="this.remove()"></div>
+            </div>
+          </div>
+        </div>
+        <div role="tabpanel" id="feat-panel-2" class="step-panel" aria-labelledby="feat-tab-2" hidden>
+          <div class="feat-grid" data-layout="b">
+            <span class="step-badge feat-head">Feature 2 — AI Task Breakdown</span>
+            <div class="feat-text">
+                <ul class="feat-desc feat-bullets">
+                  <li><b>แตกงานย่อยให้อัตโนมัติ</b> เปลี่ยนเป้าหมายกว้างๆ เป็นงานย่อย พร้อมระบุวัน เวลา หมวดหมู่ และความสำคัญครบถ้วน</li>
+                  <li><b>ตรวจสอบภาพรวมได้แบบ 2 ฝั่ง</b> หน้า Check the plan แสดงรายการงานคู่กับปฏิทิน ให้เห็นภาพรวมชัดเจนก่อนเริ่มทำ</li>
+                  <li><b>ปรับแก้ได้ก่อนยืนยัน</b> สามารถปรับแก้ข้อมูลได้ทั้งหมด หรือ Add Task เพื่อเพิ่มแผนเองได้</li>
+                </ul>              
+                <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Task Decomposition</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Clarity</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot s1" data-label="feature-02-1"><img src="images/feature-02-1.png" alt="Feature 02 UI screen 1" loading="lazy" onerror="this.remove()"></div>
+            </div>
+          </div>
+        </div>
+        <div role="tabpanel" id="feat-panel-3" class="step-panel" aria-labelledby="feat-tab-3" hidden>
+          <div class="feat-grid" data-layout="c">
+            <span class="step-badge feat-head">Feature 3 — Daily Briefing &amp; Gamified Dashboard</span>
+            <div class="feat-text">
+                <ul class="feat-desc feat-bullets">
+                  <li><b>Daily Briefing ชัดเจน</b> สรุป Today's work, Risk of delay และ Time required ด้วยแถบสีและไอคอน พร้อมกดเปิด Pop-up ดูรายละเอียดได้ทันที</li>
+                  <li><b>ลดความกดดันในการวางแผน</b> จัดวางหน้า Dashboard ให้สบายตา เห็นภาพรวมงานและเวลาที่ต้องใช้ในพริบตา</li>
+                  <li><b>สร้างแรงจูงใจ</b> ใช้ Level, Streak, Weekly Focus Heatmap และวงแหวนความคืบหน้า เพื่อสร้างแรงจูงใจให้ทำตามแผนต่อเนื่อง</li>
+                </ul>              
+                <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>At-a-Glance Overview</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Positive Reinforcement</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot s1" data-label="feature-03-1"><img src="images/feature-03-1.png" alt="Feature 03 UI screen 1" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s2" data-label="feature-03-2"><img src="images/feature-03-2.png" alt="Feature 03 UI screen 2" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s3" data-label="feature-03-3"><img src="images/feature-03-3.png" alt="Feature 03 UI screen 3" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s4" data-label="feature-03-4"><img src="images/feature-03-4.png" alt="Feature 03 UI screen 4" loading="lazy" onerror="this.remove()"></div>
+            </div>
+          </div>
+        </div>
+        <div role="tabpanel" id="feat-panel-4" class="step-panel" aria-labelledby="feat-tab-4" hidden>
+          <div class="feat-grid" data-layout="d">
+            <span class="step-badge feat-head">Feature 04 — At-Risk Task Detection &amp; Rescheduling</span>
+            <div class="feat-text">
+            <ul class="feat-desc feat-bullets">
+              <li><b>แจ้งเตือนงานเสี่ยงชัดเจน</b> ตรวจจับงานเลยกำหนด หรือใกล้ถึงกำหนดใน 2 วัน แสดงแถบสีแดงพร้อมไอคอนบน Daily Briefing</li>
+              <li><b>ระบบเชื่อมสู่การเลื่อนงานทันที</b> กดเปิด Pop-up ดูรายละเอียดพร้อมปุ่มเข้าหน้า Reschedule Preview ได้ในคลิกเดียว</li>
+              <li><b>แนะนำวันว่าง</b> แสดงวันที่แนะนำคู่กับตารางปฏิทินและป้ายภาระงาน (เช่น 1 Work หรือ Free) ช่วยตัดสินใจเลื่อนงานได้ทันที</li>
+            </ul>              
+            <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Proactive Feedback</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Adaptive Scheduling</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot s1" data-label="feature-04-1"><img src="images/feature-04-1.png" alt="Feature 04 UI screen 1" loading="lazy" onerror="this.remove()"></div>
+              <div class="feat-shot s2" data-label="feature-04-2"><img src="images/feature-04-2.png" alt="Feature 04 UI screen 2" loading="lazy" onerror="this.remove()"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 4: Outcomes & What I Learned ===== -->
+    <section id="outcomes" class="panel panel-out" aria-labelledby="outcomes-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">4</span>
+        <h2 id="outcomes-title">Outcomes &amp; What I Learned</h2>
+      </div>
+
+      <div class="out-stats">
+        <div class="out-stat">
+          <strong class="out-num">-42%</strong>
+          <h3 class="out-label">Project Creation Time</h3>
+          <p class="out-desc"><span>ลดเวลาสร้างโปรเจกต์</span><span>จาก 78.5s → 45.5s</span></p>
+        </div>
+        <div class="out-stat">
+          <strong class="out-num">100%</strong>
+          <h3 class="out-label">Task Completion Rate</h3>
+          <p class="out-desc"><span>อัตราความสำเร็จใน</span><span>เวอร์ชัน B (A/B Testing)</span></p>
+        </div>
+        <div class="out-stat">
+          <strong class="out-num">74.00</strong>
+          <h3 class="out-label">SUS Usability Score</h3>
+          <p class="out-desc"><span>คะแนนเพิ่มขึ้นจาก</span><span>68.25/100</span></p>
+        </div>
+        <a class="out-stat out-live" href="https://hosguard.web.app/" target="_blank" rel="noopener noreferrer" aria-label="Deployed Web App — open the live website in a new tab">
+          <strong class="out-num"><i class="out-dot" aria-hidden="true"></i>Live</strong>
+          <h3 class="out-label">Deployed Web App</h3>
+          <p class="out-desc"><span>พัฒนาและเปิดให้ใช้งานจริง</span><span>บน Firebase Hosting</span></p>
+          <svg class="out-ext" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <div class="out-learn">
+        <span class="step-badge">What I Learned</span>
+        <ul class="out-checks">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Human-Centered AI</b> — เรียนรู้ว่า<strong>การออกแบบระบบที่มี AI เป็นแกนหลัก ไม่ใช่แค่ทำให้ฉลาดที่สุด</strong> แต่ต้องลดความกังวลและให้ผู้ใช้รู้สึกควบคุมได้ เพราะ Planner เกี่ยวข้องกับเวลาชีวิต เราจึงให้อิสระในการเลือกทำร่วมกับ AI หรือจัดการเองได้</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>End-to-End UX/UI Process</b> — <strong>เข้าใจกระบวนการออกแบบครบวงจร</strong> ตั้งแต่การค้นหาปัญหาจากกลุ่มเป้าหมาย จนถึงการทดสอบระบบและวิเคราะห์ผล ซึ่งช่วยเปิดมุมมองให้เห็นถึงปัญหาที่แท้จริง ทำให้ปรับแก้ระบบได้อย่างแม่นยำและตอบโจทย์ผู้ใช้มากขึ้น</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Cross-Functional Collaboration</b> — ฝึกการสื่อสารกับทีมนักพัฒนา และเข้าใจภาพรวมเทคโนโลยี ช่วยให้การส่งมอบงานออกแบบราบรื่น และ<strong>ผลักดันดีไซน์สู่ Web Application ที่เปิดใช้งานจริงได้สำเร็จ</strong></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Next & Previous Project ===== -->
+    <nav class="next-project" aria-label="Project navigation">
+      <div class="next-bar">
+        <span class="next-label">Open Next Folder</span>
+        <a href="#" class="next-top">Back To Top
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+      <!-- TODO: เปลี่ยน href เป็นไฟล์หน้าโปรเจกต์ SUT DentQ AI เมื่อสร้างเสร็จ -->
+      <a href="ThunQ.html" class="next-card" data-theme="sky">
+        <div class="next-text">
+          <h3>SUT DentQ AI (ThunQ)</h3>
+          <p>Simplifying dental visits through an AI-powered queue and symptom-screening chatbot</p>
+        </div>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </span>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+
+      <div class="prev-bar">
+        <span class="next-label">Open Previous Folder</span>
+      </div>
+      <a href="line-stickers.html" class="next-card is-prev" data-theme="lavender" data-reveal>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+        </span>
+        <div class="next-text">
+          <h3>Well-Shaped — LINE Stickers</h3>
+          <p>Crafting 32 expressive characters in a 2D geometric prism style</p>
+        </div>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- Footer (same markup as index.html; only the links differ) -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo">Panchaporn<span>.</span></a>
+        <p class="footer-tagline">Always open to new opportunities in UX/UI and Web Design.</p>
+
+        <div class="footer-actions">
+          <div class="email-pill">
+            <span id="email-text">panchaporn0611@gmail.com</span>
+            <button type="button" class="copy-btn" id="copy-email">Copy</button>
+          </div>
+          <a href="images/resume.pdf" class="btn-outline" target="_blank" rel="noopener">
+            My Resume
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About Me</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Panchaporn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="tq-lightbox" id="tq-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="tq-lb-btn tq-lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button type="button" class="tq-lb-btn tq-lb-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img class="tq-lb-img" src="" alt="" />
+    <button type="button" class="tq-lb-btn tq-lb-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <span class="tq-lb-count" aria-live="polite"></span>
+  </div>
+
+  <script src="project.js" defer></script>
+</body>
+</html>

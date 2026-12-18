@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiosk Wayfinding | Panchaporn</title>
+  <meta name="description" content="Kiosk Wayfinding: Simplifying indoor building navigation through an intuitive touchscreen interface — a UX/UI redesign and floor map redrawing case study by Panchaporn." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans+Thai:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="project-page kiosk" data-theme="periwinkle">
+
+  <!-- ===== Top Navbar ===== -->
+  <header class="navbar">
+    <a href="index.html#projects" class="nav-back" aria-label="Back to projects">&lt;<span class="nav-back-text"> Back</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects" class="active">Projects</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <a href="images/resume.pdf" class="btn-resume" target="_blank" rel="noopener">
+      My Resume
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </header>
+
+  <main class="project-wrap">
+
+    <!-- ===== Hero ===== -->
+    <section class="project-hero" aria-labelledby="project-title" data-reveal>
+      <p class="project-tag"><strong>PROJECT</strong> <span>&bull; Interactive Kiosk</span></p>
+
+      <div class="project-card">
+        <div class="project-head">
+          <h1 id="project-title">Kiosk Wayfinding</h1>
+          <p class="project-sub">Simplifying indoor building navigation through an intuitive touchscreen interface</p>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Project Type</dt>
+            <dd>Team Project</dd>
+          </div>
+          <div class="meta-item">
+            <dt>My Role</dt>
+            <dd>UX Research &amp; Evaluation,<br />UI Redesign &amp; Floor Map Redrawing</dd>          </div>
+          <div class="meta-item">
+            <dt>Time</dt>
+            <dd>January 2026</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Platform</dt>
+            <dd>Interactive Kiosk</dd>
+          </div>
+          <div class="meta-item meta-wide">
+            <dt>Tools</dt>
+            <dd>Figma (Wireframe), Adobe Illustrator (Map Redrawing)</dd>
+          </div>
+        </dl>
+
+        <div class="hero-banner" data-label="assets/kiosk/cover.png" data-lb-group>
+          <img src="assets/kiosk/cover.png" alt="Kiosk Wayfinding — Interactive touchscreen building navigation cover"
+               onerror="this.remove()" />
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://kioskmap-1101080.web.app/" class="btn-pill btn-proto" target="_blank" rel="noopener noreferrer">
+            View Interactive Prototype
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section nav (1-4) ===== -->
+    <nav class="section-nav" aria-label="Project sections" data-reveal>
+      <a href="#overview" class="active">1. Project Overview</a>
+      <a href="#design-process">2. Design Process</a>
+      <a href="#key-features">3. Key Features &amp; UX Decisions</a>
+      <a href="#outcomes">4. Outcomes &amp; What I Learned</a>
+    </nav>
+
+    <!-- ===== Section 1: Project Overview ===== -->
+    <section id="overview" class="panel" aria-labelledby="overview-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h2 id="overview-title">Project Overview</h2>
+      </div>
+
+      <p class="lead">
+        <span class="brand">Kiosk Wayfinding</span> คือ ระบบค้นหาห้องและนำทางภายในอาคารรัฏฐสีมาคุณากร มหาวิทยาลัยเทคโนโลยีสุรนารี
+        ที่นำมาออกแบบอินเทอร์เฟซและวาดแผนผังใหม่เพื่อช่วยให้ผู้ใช้งานค้นหาห้องและเข้าใจโครงสร้างอาคารได้สะดวกและรวดเร็วขึ้น
+      </p>
+
+      <div class="ps-grid">
+        <div class="box box-problem">
+          <h3>The Problem</h3>
+          <ul>
+            <li>
+              <strong>No Clear Room Categorization:</strong>
+              <span>ข้อมูลเดิมไม่ได้จัดหมวดหมู่และแยกประเภทห้อง ส่งผลให้ผู้ใช้งานต้องไล่สายตาค้นหาทีละชั้นและสับสนกับรหัสห้องที่คล้ายกัน</span>
+            </li>
+            <li>
+              <strong>Inconsistent Visual Standards:</strong>
+              <span>สีที่ใช้ระบุประเภทห้องในแต่ละชั้นไม่เป็นมาตรฐานเดียวกัน ทำให้ผู้ใช้เกิดความสับสน</span>
+            </li>
+            <li>
+              <strong>Poor Touch Ergonomics:</strong>
+              <span>ตู้ไม่มีป้ายบอกวิธีใช้งาน ไม่มีปุ่มค้นหาและไม่มีระบบแสดงตำแหน่งห้องที่เลือก</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box box-solution">
+          <h3>The Solution</h3>
+          <ul>
+            <li>
+              <strong>Categorized &amp; Color-Coded Directory:</strong>
+              <span>จัดหมวดหมู่ห้องให้ชัดเจน พร้อมสีประจำหมวดหมู่เดียวกันทุกชั้นเพื่อการสแกนหาข้อมูลที่รวดเร็ว</span>
+            </li>
+            <li>
+              <strong>Interactive Floor Plan Highlight:</strong>
+              <span>กดเลือกห้องจากรายชื่อแล้วไฮไลต์ตำแหน่งห้องพร้อมชื่อบนแผนผัง รวมถึงแตะดูชื่อห้องที่เลือกได้ทันที</span>
+            </li>
+            <li>
+              <strong>Ergonomic Layout &amp; Updated Maps:</strong>
+              <span>วาดผังอาคารใหม่ทั้ง 5 ชั้นให้ตรงกับปัจจุบัน ปรับปุ่มกดให้เหมาะสมกับการสัมผัส และวางตำแหน่งข้อความแนะนำอย่างชัดเจน</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="kw-walk">
+        <h3 class="kw-walk-title">Kiosk Wayfinding — System Walkthrough</h3>
+        <div class="kw-video" data-label="Video Preview">
+          <video controls muted playsinline preload="metadata" poster="assets/kiosk/walkthrough-poster.jpg" onerror="this.remove()">
+            <source src="assets/kiosk/walkthrough.mp4" type="video/mp4" onerror="this.parentElement.remove()" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 2: Design Process ===== -->
+    <section id="design-process" class="panel panel-design" aria-labelledby="design-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h2 id="design-title">Design Process</h2>
+      </div>
+
+      <div class="step-tabs" role="tablist" aria-label="Design process steps">
+        <button type="button" role="tab" id="step-tab-1" class="step-tab is-active" aria-selected="true"  aria-controls="step-panel-1">Step 1 — Usability</button>
+        <button type="button" role="tab" id="step-tab-2" class="step-tab" aria-selected="false" aria-controls="step-panel-2" tabindex="-1">Step 2 — User Research</button>
+        <button type="button" role="tab" id="step-tab-3" class="step-tab" aria-selected="false" aria-controls="step-panel-3" tabindex="-1">Step 3 — Ideate</button>
+        <button type="button" role="tab" id="step-tab-4" class="step-tab" aria-selected="false" aria-controls="step-panel-4" tabindex="-1">Step 4 — UI Redesign</button>
+        <button type="button" role="tab" id="step-tab-5" class="step-tab" aria-selected="false" aria-controls="step-panel-5" tabindex="-1">Step 5 — Prototype</button>
+      </div>
+
+      <div class="step-card">
+
+        <!-- ---------- Step 01: Heuristic Evaluation ---------- -->
+        <div role="tabpanel" id="step-panel-1" class="step-panel" aria-labelledby="step-tab-1">
+          <span class="step-badge">Heuristic Evaluation</span>
+          <p class="step-desc">
+            ประเมินการใช้งานตู้ Kiosk ระบบเดิมด้วยเกณฑ์ Nielsen’s 10 Usability Heuristics<br />
+            เพื่อระบุปัญหาด้านการใช้งานอย่างเป็นระบบ <strong>โดยพบประเด็นปัญหาหลักใน 6 จาก 10 เกณฑ์</strong>
+          </p>
+
+          <div class="kw-heur-grid">
+            <!-- Left panels -->
+            <div class="kw-heur-panels">
+              <!-- Heuristic 1 -->
+              <div role="tabpanel" id="heur-panel-1" class="kw-heur-panel" aria-labelledby="heur-tab-1">
+                <h4 class="kw-heur-title">Match Between System &amp; The Real World</h4>
+                <div class="kw-heur-media" data-lb-group>
+                  <div class="ver-img" data-label="heur-1"><img src="assets/kiosk/heur-1.png" alt="Heuristic 1 — Match Between System and The Real World" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>ใช้ตัวย่อเฉพาะทาง (เช่น ST2, M1, CCS) ซึ่งเป็นรหัสที่คนทั่วไปอาจจะไม่เข้าใจความหมายในทันทีหากไม่มองเทียบกับคำอธิบายด้านบน</p>
+                </div>
+              </div>
+
+              <!-- Heuristic 2 -->
+              <div role="tabpanel" id="heur-panel-2" class="kw-heur-panel" aria-labelledby="heur-tab-2" hidden>
+                <h4 class="kw-heur-title">Consistency &amp; Standards</h4>
+                <div class="kw-heur-media is-pair" data-lb-group>
+                  <div class="ver-img" data-label="heur-a"><img src="assets/kiosk/heur-2a.png" alt="Heuristic 2a — Consistency and Standards" loading="lazy" onerror="this.remove()" /></div>
+                  <div class="ver-img" data-label="heur-b"><img src="assets/kiosk/heur-2b.png" alt="Heuristic 2b — Consistency and Standards" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>สีที่ใช้ระบุประเภทห้องในแต่ละชั้นไม่เป็นมาตรฐานเดียวกัน เช่น ในชั้น 4 สีม่วงคือห้องสำนักงาน (DD) แต่ในชั้นอื่นสีม่วงกลับถูกใช้เป็นห้องปฏิบัติการ (DD)</p>
+                </div>
+              </div>
+
+              <!-- Heuristic 3 -->
+              <div role="tabpanel" id="heur-panel-3" class="kw-heur-panel" aria-labelledby="heur-tab-3" hidden>
+                <h4 class="kw-heur-title">Error Prevention</h4>
+                <div class="kw-heur-media" data-lb-group>
+                  <div class="ver-img" data-label="heur-3"><img src="assets/kiosk/heur-3.png" alt="Heuristic 3 — Error Prevention" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>ผู้ใช้กลุ่มอาจารย์ไม่รู้ว่าหน้าจอสามารถเลื่อนได้ เพราะไม่มีปุ่มหรือไอคอนบอก</p>
+                </div>
+              </div>
+
+              <!-- Heuristic 4 -->
+              <div role="tabpanel" id="heur-panel-4" class="kw-heur-panel" aria-labelledby="heur-tab-4" hidden>
+                <h4 class="kw-heur-title">Recognition Rather Than Recall</h4>
+                <div class="kw-heur-media" data-lb-group>
+                  <div class="ver-img" data-label="heur-4"><img src="assets/kiosk/heur-4.png" alt="Heuristic 4 — Recognition Rather Than Recall" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>แยกส่วนข้อมูลระหว่างแผนผังของชั้นที่มีการใช้อักษรย่อต่างๆ และใช้สีเฉพาะตัวที่ต้องมาอ่านคำอธิบายด้านบน</p>
+                </div>
+              </div>
+
+              <!-- Heuristic 5 -->
+              <div role="tabpanel" id="heur-panel-5" class="kw-heur-panel" aria-labelledby="heur-tab-5" hidden>
+                <h4 class="kw-heur-title">Flexibility &amp; Efficiency of Use</h4>
+                <div class="kw-heur-media" data-lb-group>
+                  <div class="ver-img" data-label="heur-5"><img src="assets/kiosk/heur-5.png" alt="Heuristic 5 — Flexibility and Efficiency of Use" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>ระบบมีแค่การให้ผู้ใช้กวาดสายตาดูแผนที่หรือกดเลือกตามชั้น 1-5 เท่านั้น ไม่มีระบบค้นหาที่ค้นหาห้องที่ต้องการได้</p>
+                </div>
+              </div>
+
+              <!-- Heuristic 6 -->
+              <div role="tabpanel" id="heur-panel-6" class="kw-heur-panel" aria-labelledby="heur-tab-6" hidden>
+                <h4 class="kw-heur-title">Help &amp; Documentation</h4>
+                <div class="kw-heur-media" data-lb-group>
+                  <div class="ver-img" data-label="heur-6"><img src="assets/kiosk/heur-6.png" alt="Heuristic 6 — Help and Documentation" loading="lazy" onerror="this.remove()" /></div>
+                </div>
+                <div class="kw-heur-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.2" stroke-linecap="round"/></svg>
+                  <p>เมื่อผู้ใช้เดินเข้ามาที่ตู้หน้าจอจะแสดงแผนที่ทันทีโดยไม่มีข้อความสั้นๆ ที่บอกว่าควรเริ่มใช้งานอย่างไร</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 6 vertical tabs -->
+            <div class="kw-heur-tabs" role="tablist" aria-label="Usability heuristic issues">
+              <button type="button" role="tab" id="heur-tab-1" class="kw-heur-tab is-active" aria-selected="true" aria-controls="heur-panel-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+                <span>Match Between System &amp; The Real World</span>
+              </button>
+              <button type="button" role="tab" id="heur-tab-2" class="kw-heur-tab" aria-selected="false" aria-controls="heur-panel-2" tabindex="-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14M4 8l3-3 3 3M4 16l3 3 3-3M13 7h7M13 12h7M13 17h7"/></svg></span>
+                <span>Consistency &amp; Standards</span>
+              </button>
+              <button type="button" role="tab" id="heur-tab-3" class="kw-heur-tab" aria-selected="false" aria-controls="heur-panel-3" tabindex="-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17v.2"/></svg></span>
+                <span>Error Prevention</span>
+              </button>
+              <button type="button" role="tab" id="heur-tab-4" class="kw-heur-tab" aria-selected="false" aria-controls="heur-panel-4" tabindex="-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 7a4 4 0 0 0-2.5 7.1c.6.5 1 1.2 1 1.9h3c0-.7.4-1.4 1-1.9A4 4 0 0 0 12 7z"/><path d="M12 2v1.5M4.9 4.9l1.1 1.1M19.1 4.9 18 6M2 11h1.5M20.5 11H22"/></svg></span>
+                <span>Recognition Rather Than Recall</span>
+              </button>
+              <button type="button" role="tab" id="heur-tab-5" class="kw-heur-tab" aria-selected="false" aria-controls="heur-panel-5" tabindex="-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 13H20a2 2 0 0 1 0 4h-.6v2a1 1 0 0 1-1 1h-3.6v-.6a2 2 0 1 0-4 0v.6H7a1 1 0 0 1-1-1v-3.6h-.6a2 2 0 1 1 0-4H6V8a1 1 0 0 1 1-1h3.6v-.6a2 2 0 1 1 4 0V7H18a1 1 0 0 1 1 1v5z"/></svg></span>
+                <span>Flexibility &amp; Efficiency of Use</span>
+              </button>
+              <button type="button" role="tab" id="heur-tab-6" class="kw-heur-tab" aria-selected="false" aria-controls="heur-panel-6" tabindex="-1">
+                <span class="kw-heur-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+                <span>Help &amp; Documentation</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 02: User Research ---------- -->
+        <div role="tabpanel" id="step-panel-2" class="step-panel" aria-labelledby="step-tab-2" hidden>
+          <span class="step-badge">User Research</span>
+          <p class="step-desc">ศึกษาปัญหาและทำความเข้าใจพฤติกรรมการค้นหาเส้นทางผ่านระบบ Kiosk เดิม โดยทดลองใช้งานร่วมกันภายในทีม แลกเปลี่ยนความคิดเห็นกับอาจารย์และกลุ่มอื่น ๆ ในชั้นเรียน ก่อนนำข้อมูลมาวิเคราะห์ร่วมกัน</p>
+
+          <div class="kw-personas">
+            <h3 class="step-h">Personas</h3>
+            <p class="persona-intro">สร้าง Persona 3 กลุ่มเพื่อเป็นตัวแทนผู้ใช้ที่มีบริบทแตกต่างกัน</p>
+            <div class="persona-row">
+              <div class="persona">
+                <p class="persona-name">อาจารย์น้อย อายุ 39 ปี</p>
+                <span class="avatar">
+                  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                  <img src="assets/kiosk/persona-1.png" alt="อาจารย์น้อย" loading="lazy" onerror="this.remove()" />
+                </span>
+                <p class="persona-role">อาจารย์ประจำภาควิชา</p>
+              </div>
+              <div class="persona">
+                <p class="persona-name">คุณศักดิ์ อายุ 45 ปี</p>
+                <span class="avatar">
+                  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                  <img src="assets/kiosk/persona-2.png" alt="คุณศักดิ์" loading="lazy" onerror="this.remove()" />
+                </span>
+                <p class="persona-role">ผู้มาติดต่อภายนอก</p>
+              </div>
+              <div class="persona">
+                <p class="persona-name">คุณเมอร์รี่ อายุ 20 ปี</p>
+                <span class="avatar">
+                  <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                  <img src="assets/kiosk/persona-3.png" alt="คุณเมอร์รี่" loading="lazy" onerror="this.remove()" />
+                </span>
+                <p class="persona-role">นักศึกษาปริญญาตรี</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a href="assets/kiosk/personas.pdf" class="btn-pill btn-sm btn-proto" target="_blank" rel="noopener noreferrer">
+              View Personas
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <a href="assets/kiosk/user-journey-map.pdf" class="btn-pill btn-sm btn-proto" target="_blank" rel="noopener noreferrer">
+              View User Journey Map
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ---------- Step 03: Ideate ---------- -->
+        <div role="tabpanel" id="step-panel-3" class="step-panel" aria-labelledby="step-tab-3" hidden>
+          <span class="step-badge">Information Architecture &amp; Visual Direction</span>
+          <p class="step-desc">นำปัญหาที่ค้นพบมากำหนดแนวทางการดีไซน์ โดยสร้าง Moodboard โทนสีน้ำเงิน-ขาว ที่ดูเป็นทางการและสบายตา พร้อมวางโครงสร้างหน้าจอใหม่ด้วย Grid System</p>
+
+          <div class="kw-compare" data-lb-group>
+            <div class="ver-card">
+              <span class="ver-badge">Before</span>
+              <div class="kw-compare-stack">
+                <div class="ver-img" data-label="ideate-before-1"><img src="assets/kiosk/ideate-before-1.png" alt="Ideate Before 1" loading="lazy" onerror="this.remove()" /></div>
+                <div class="ver-img" data-label="ideate-before-2"><img src="assets/kiosk/ideate-before-2.png" alt="Ideate Before 2" loading="lazy" onerror="this.remove()" /></div>
+              </div>
+            </div>
+            <div class="ver-card">
+              <span class="ver-badge">After</span>
+              <div class="kw-compare-stack">
+                <div class="ver-img" data-label="ideate-after-1"><img src="assets/kiosk/ideate-after-1.png" alt="Ideate After 1" loading="lazy" onerror="this.remove()" /></div>
+                <div class="ver-img" data-label="ideate-after-2"><img src="assets/kiosk/ideate-after-2.png" alt="Ideate After 2" loading="lazy" onerror="this.remove()" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 04: UI Redesign ---------- -->
+        <div role="tabpanel" id="step-panel-4" class="step-panel" aria-labelledby="step-tab-4" hidden>
+          <span class="step-badge">Map Redraw &amp; UI Redesign</span>
+          <p class="step-desc">ลงมือวาดแผนผังอาคารรัฏฐสีมาคุณากรใหม่ครบทั้ง 5 ชั้น พร้อมออกแบบอินเทอร์เฟซใหม่ให้ตอบโจทย์การใช้งานหน้าตู้จริง</p>
+
+          <div class="kw-compare is-maps" data-lb-group>
+            <div class="ver-card">
+              <span class="ver-badge">Before</span>
+              <div class="kw-compare-stack">
+                <div class="ver-img" data-label="map-before-1"><img src="assets/kiosk/map-before-1.png" alt="Map Redesign Before 1" loading="lazy" onerror="this.remove()" /></div>
+                <div class="ver-img" data-label="map-before-2"><img src="assets/kiosk/map-before-2.png" alt="Map Redesign Before 2" loading="lazy" onerror="this.remove()" /></div>
+              </div>
+            </div>
+            <div class="ver-card">
+              <span class="ver-badge">After</span>
+              <div class="kw-compare-stack">
+                <div class="ver-img" data-label="map-after-1"><img src="assets/kiosk/map-after-1.png" alt="Map Redesign After 1" loading="lazy" onerror="this.remove()" /></div>
+                <div class="ver-img" data-label="map-after-2"><img src="assets/kiosk/map-after-2.png" alt="Map Redesign After 2" loading="lazy" onerror="this.remove()" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 05: Prototype ---------- -->
+        <div role="tabpanel" id="step-panel-5" class="step-panel" aria-labelledby="step-tab-5" hidden>
+          <span class="step-badge">Prototype &amp; Class Presentation</span>
+          <p class="step-desc">ส่งมอบไฟล์ดีไซน์และแผนผังใหม่ให้สมาชิกในทีมพัฒนาเป็น Interactive Web Prototype จากนั้นนำตัวต้นแบบมาทดลองใช้งานร่วมกันภายในทีมเพื่อตรวจสอบความถูกต้องของผังห้อง ปุ่มกด และการโต้ตอบ ก่อนนำเสนอผลงานและเหตุผลด้าน UX Research ในชั้นเรียน</p>
+          <div class="indent btn-row">
+            <a href="https://kioskmap-1101080.web.app/" class="btn-pill btn-sm btn-proto" target="_blank" rel="noopener noreferrer">
+              View Interactive Prototype
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /.step-card -->
+    </section>
+
+    <!-- ===== Section 3: Key Features & UX Decisions ===== -->
+    <section id="key-features" class="panel panel-feat" aria-labelledby="features-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h2 id="features-title">Key Features &amp; UX Decisions</h2>
+      </div>
+
+      <div class="feat-tabs" role="tablist" aria-label="Key features">
+        <button type="button" role="tab" id="feat-tab-1" class="feat-tab is-active" aria-selected="true" aria-controls="feat-panel-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></span>
+          <span class="feat-txt"><b>Feature 1</b><small>Color-Coded Directory</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-2" class="feat-tab" aria-selected="false" aria-controls="feat-panel-2" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6" r="2.2"/><circle cx="17" cy="18" r="2.2"/><path d="M7 8.2v7.8a3 3 0 0 0 6 0V8a3 3 0 0 1 4-2.8V15.8"/></svg></span>
+          <span class="feat-txt"><b>Feature 2</b><small>Interactive Floor Plan</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-3" class="feat-tab" aria-selected="false" aria-controls="feat-panel-3" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+          <span class="feat-txt"><b>Feature 3</b><small>5-Floor Map &amp; Icons</small></span>
+        </button>
+      </div>
+
+      <div class="feat-card">
+        <!-- Feature 1 -->
+        <div role="tabpanel" id="feat-panel-1" class="step-panel" aria-labelledby="feat-tab-1">
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 1 — Color-Coded Directory &amp; Color-Coded Directory</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>จัดหมวดหมู่ชัดเจน:</b> แยกรายชื่อห้องด้านบนออกเป็นกลุ่มตามประเภทการใช้งาน ช่วยให้กวาดสายตาหาเป้าหมายได้เร็วกว่าเดิม</li>
+                <li><b>แถบสีตรงห้องกับผังอาคาร:</b> ใส่พื้นหลังสีให้รายชื่อห้องแต่ละห้องตรงกับสีพื้นที่บนแผนผัง ลดปัญหาความสับสนจากสีที่ไม่เป็นมาตรฐานในระบบเดิม</li>
+                <li><b>ลดภาระการจำ:</b> ผู้ใช้ไม่ต้องไล่เทียบตัวย่อไปมาระหว่างคำอธิบายกับแผนผังหลายรอบเหมือนเดิม</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Visual Hierarchy</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Color Consistency</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot" data-label="f1"><img src="assets/kiosk/f1.png" alt="Feature 1 — Categorized and Color-Coded Directory" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div role="tabpanel" id="feat-panel-2" class="step-panel" aria-labelledby="feat-tab-2" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 2 — Interactive Floor Plan &amp; Bi-directional Highlight</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>เชื่อมโยงรายชื่อกับแผนผังแบบสองทาง:</b> เมื่อกดเลือกห้องจากรายชื่อด้านบน ตำแหน่งห้องนั้นจะไฮไลต์ขึ้นมาบนแผนผังทันที</li>
+                <li><b>ตรวจสอบชื่อห้องได้ทันทีบนแผนผัง:</b> เมื่อแตะหรือชี้ที่ห้องใดบนแผนผัง ระบบจะแสดงชื่อห้องนั้นในกล่อง "ห้องที่เลือก" ช่วยยืนยันความถูกต้อง</li>
+                <li><b>ลดเวลาการไล่หาเลขห้อง:</b> แก้ปัญหา Pain Point ของทั้งนักศึกษาและอาจารย์ที่มักสับสนรหัสห้องเรียนที่คล้ายกัน</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Interactive Feedback</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Error Reduction</li>
+              </ul>
+            </div>
+            <div class="feat-media" data-lb-group>
+              <div class="feat-shot" data-label="f2"><img src="assets/kiosk/f2.png" alt="Feature 2 — Interactive Floor Plan and Bi-directional Highlight" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div role="tabpanel" id="feat-panel-3" class="step-panel" aria-labelledby="feat-tab-3" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 3 — Updated 5-Floor Map &amp; Clear Wayfinding Icons</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>วาดผังอาคารใหม่ครบทั้ง 5 ชั้น:</b> ปรับปรุงโครงสร้างและเพิ่มห้องให้ตรงกับสภาพอาคารรัฏฐสีมาคุณากรในปัจจุบัน เพิ่มความน่าเชื่อถือให้ข้อมูล</li>
+                <li><b>ไอคอนสิ่งอำนวยความสะดวกที่ชัดเจน:</b> ปรับสัญลักษณ์จุดสำคัญ เช่น ห้องน้ำ ลิฟต์ บันไดเลื่อน และทางออกฉุกเฉิน ให้สังเกตเห็นได้ทันทีโดยไม่ต้องอ่านข้อความยาว</li>
+                <li><b>จัดระเบียบด้วย Grid และ White Space:</b> ลดความแออัดของเส้นและตัวอักษร ทำให้แผนผังอ่านง่ายแม้สำหรับผู้มาติดต่อภายนอกที่ไม่คุ้นเคยอาคาร</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Information Clarity</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Data Accuracy</li>
+              </ul>
+            </div>
+            <div class="feat-media is-stack" data-lb-group>
+              <div class="feat-shot" data-label="f3-1"><img src="assets/kiosk/f3-1.png" alt="Feature 3 — Updated 5-Floor Map and Toilet Icon" loading="lazy" onerror="this.remove()" /></div>
+              <div class="feat-shot" data-label="f3-2"><img src="assets/kiosk/f3-2.png" alt="Feature 3 — Escalator Wayfinding Icon" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 4: Outcomes & What I Learned ===== -->
+    <section id="outcomes" class="panel panel-out" aria-labelledby="outcomes-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">4</span>
+        <h2 id="outcomes-title">Outcomes &amp; What I Learned</h2>
+      </div>
+
+      <div class="out-stats">
+        <div class="out-stat">
+          <h3 class="out-label">UI Redesign</h3>
+          <p class="out-desc"><span>ได้แนวทางการออกแบบหน้าจอ Kiosk</span><span>ใหม่ที่ปรับปรุงจากปัญหาของระบบเดิม</span></p>
+        </div>
+        <div class="out-stat">
+          <h3 class="out-label">Prototyping</h3>
+          <p class="out-desc"><span>ได้ Wireframe และ Interactive Prototype</span><span>สำหรับนำเสนอแนวคิดการใช้งาน</span></p>
+        </div>
+        <div class="out-stat">
+          <h3 class="out-label">Building Map Redesign</h3>
+          <p class="out-desc"><span>ได้แผนผังอาคารที่ปรับปรุงข้อมูลห้อง สี</span><span>และสัญลักษณ์จุดบริการให้ชัดเจนขึ้น</span></p>
+        </div>
+      </div>
+
+      <div class="out-learn">
+        <span class="step-badge">What I Learned</span>
+        <ul class="out-checks">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Research-Backed Redesign</b> — เรียนรู้ว่า<strong>การรีดีไซน์ที่ดี</strong>ไม่ได้เริ่มจากการเปลี่ยนสีให้สวย แต่ต้อง<strong>เริ่มจากการประเมินปัญหาอย่างมีหลักการ</strong>ด้วย Heuristic Evaluation และเข้าใจบริบทจริงของคนแต่ละกลุ่มผ่าน Persona และ User Journey Map</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Physical Context &amp; Ergonomics</b> — การออกแบบ<strong>หน้าจอตู้ Kiosk แตกต่างจากเว็บทั่วไป</strong> เพราะต้องคำนึงถึงระยะยืน การเอื้อมมือแตะปุ่ม และความชัดเจนของตัวอักษรในพื้นที่สาธารณะ</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Visual Consistency in Complex Data</b> — การ<strong>จัดระเบียบข้อมูลแผนผังอาคารที่มีห้องจำนวนมาก</strong>ให้เข้าใจง่าย ต้องอาศัย Grid System การจัดหมวดหมู่ และมาตรฐานสีที่สอดคล้องกันทุกชั้น เพื่อลดภาระการตีความของผู้ใช้ให้เหลือน้อยที่สุด</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Next & Previous Project ===== -->
+    <nav class="next-project" aria-label="Project navigation">
+      <div class="next-bar">
+        <span class="next-label">Open Next Folder</span>
+        <a href="#" class="next-top">Back To Top
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+      <a href="charles-keith.html" class="next-card" data-theme="amber">
+        <div class="next-text">
+          <h3>CHARLES &amp; KEITH Homepage Replica</h3>
+          <p>Recreating an e-commerce experience with responsive layouts and interactive shopping features</p>
+        </div>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </span>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+
+      <div class="prev-bar">
+        <span class="next-label">Open Previous Folder</span>
+      </div>
+      <a href="ThunQ.html" class="next-card is-prev" data-theme="sky" data-reveal>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+        </span>
+        <div class="next-text">
+          <h3>SUT DentQ AI (ThunQ)</h3>
+          <p>Simplifying dental visits through an AI-powered queue and symptom-screening chatbot</p>
+        </div>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo">Panchaporn<span>.</span></a>
+        <p class="footer-tagline">Always open to new opportunities in UX/UI and Web Design.</p>
+
+        <div class="footer-actions">
+          <div class="email-pill">
+            <span id="email-text">panchaporn0611@gmail.com</span>
+            <button type="button" class="copy-btn" id="copy-email">Copy</button>
+          </div>
+          <a href="images/resume.pdf" class="btn-outline" target="_blank" rel="noopener">
+            My Resume
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About Me</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Panchaporn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="tq-lightbox" id="tq-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="tq-lb-btn tq-lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button type="button" class="tq-lb-btn tq-lb-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img class="tq-lb-img" src="" alt="" />
+    <button type="button" class="tq-lb-btn tq-lb-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <span class="tq-lb-count" aria-live="polite"></span>
+  </div>
+
+  <script src="project.js" defer></script>
+</body>
+</html>

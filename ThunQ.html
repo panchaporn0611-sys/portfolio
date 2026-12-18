@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUT DentQ AI (ThunQ) | Panchaporn</title>
+  <meta name="description" content="SUT DentQ AI (ThunQ): Simplifying dental visits through an AI-powered queue and symptom-screening chatbot — a UX/UI and service design case study by Panchaporn." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans+Thai:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="project-page thunq" data-theme="sky">
+
+  <!-- ===== Top Navbar ===== -->
+  <header class="navbar">
+    <a href="index.html#projects" class="nav-back" aria-label="Back to projects">&lt;<span class="nav-back-text"> Back</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#projects" class="active">Projects</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <a href="images/resume.pdf" class="btn-resume" target="_blank" rel="noopener">
+      My Resume
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </header>
+
+  <main class="project-wrap">
+
+    <!-- ===== Hero ===== -->
+    <section class="project-hero" aria-labelledby="project-title" data-reveal>
+      <p class="project-tag"><strong>PROJECT</strong> <span>&bull; LINE Chatbot</span></p>
+
+      <div class="project-card">
+        <div class="project-head">
+          <h1 id="project-title">SUT DentQ AI (ThunQ)</h1>
+          <p class="project-sub">Simplifying dental visits through an AI-powered queue and symptom-screening chatbot</p>
+        </div>
+
+        <dl class="meta-grid">
+          <div class="meta-item">
+            <dt>Project Type</dt>
+            <dd>Team Project | Digital Hackathon</dd>
+          </div>
+          <div class="meta-item">
+            <dt>My Role</dt>
+            <dd>UX/UI Designer &amp; Business Strategist (Pitching Presenter)</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Time</dt>
+            <dd>June 2026</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Platform</dt>
+            <dd>LINE Chatbot</dd>
+          </div>
+          <div class="meta-item meta-wide">
+            <dt>Tools</dt>
+            <dd>Figma (Prototype), Canva (Pitch Deck)</dd>
+          </div>
+        </dl>
+
+        <div class="hero-banner" data-label="assets/thunq/cover.png" data-lb-group>
+          <img src="assets/thunq/cover.png" alt="SUT DentQ AI (ThunQ) — AI-powered dental queue and symptom-screening chatbot cover"
+               onerror="this.remove()" />
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://www.figma.com/design/ls6LVMTl84rNF9nIZ8UFUa/ThunQ?node-id=34-17&t=p0UPu6QUgOsxs6iA-1" class="btn-pill btn-site" target="_blank" rel="noopener noreferrer">
+            View Wireframe
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section nav (1-4) ===== -->
+    <nav class="section-nav" aria-label="Project sections" data-reveal>
+      <a href="#overview" class="active">1. Project Overview</a>
+      <a href="#design-process">2. Design Process</a>
+      <a href="#key-features">3. Key Features &amp; UX Decisions</a>
+      <a href="#outcomes">4. Outcomes &amp; What I Learned</a>
+    </nav>
+
+    <!-- ===== Section 1: Project Overview ===== -->
+    <section id="overview" class="panel" aria-labelledby="overview-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h2 id="overview-title">Project Overview</h2>
+      </div>
+
+      <p class="lead">
+        <span class="brand">ThunQ</span> คือ LINE Chatbot บริการจัดการคิวทันตกรรม ที่นำ AI มาช่วยคัดกรองอาการเบื้องต้น
+        พร้อมสนับสนุนการจองคิวและติดตามสถานะคิวแบบเรียลไทม์ เพื่อเพิ่มความสะดวกให้แก่ผู้รับบริการและช่วยลดภาระงานของเจ้าหน้าที่
+      </p>
+
+      <div class="ps-grid">
+        <div class="box box-problem">
+          <h3>The Problem</h3>
+          <ul>
+            <li>
+              <strong>Time &amp; Location Friction:</strong>
+              <span>ผู้ป่วยต้องเสียเวลาเดินทางมาจองคิวหน้างานในเวลาทำการเท่านั้น</span>
+            </li>
+            <li>
+              <strong>High Staff Workload:</strong>
+              <span>ขาดช่องทางยกเลิกหรือเลื่อนนัดที่สะดวก ทำให้เจ้าหน้าที่เผชิญภาวะงานล้นมือ</span>
+            </li>
+            <li>
+              <strong>Uncertain Waiting Time:</strong>
+              <span>ผู้ป่วยไม่ทราบสถานะคิวที่แน่นอน ทำให้เสียเวลานั่งรอคิวเป็นเวลานาน</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box box-solution">
+          <h3>The Solution</h3>
+          <ul>
+            <li>
+              <strong>AI Symptom Analysis:</strong>
+              <span>ซักประวัติและคัดกรองระดับความเร่งด่วนเบื้องต้นด้วย AI ก่อนจ่ายคิว</span>
+            </li>
+            <li>
+              <strong>Smart Quota Allocation:</strong>
+              <span>แบ่งโควตาคิว Online 60% และ Walk-in 40% พร้อมระบบ Auto-Lock ป้องกันคิวชน</span>
+            </li>
+            <li>
+              <strong>Real-Time Queue &amp; Auto-Reminder:</strong>
+              <span>เช็กสถานะคิวสดผ่าน LINE และดึง Waiting List เสียบแทนอัตโนมัติเมื่อมีการยกเลิก</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tq-walk">
+        <h3 class="tq-walk-title">ThunQ — System Walkthrough</h3>
+        <div class="tq-video" data-label="Mockup Video Preview">
+          <video controls muted playsinline preload="metadata" poster="assets/thunq/walkthrough-poster.jpg" onerror="this.remove()">
+            <source src="assets/thunq/walkthrough.mp4" type="video/mp4" onerror="this.parentElement.remove()" />
+          </video>
+        </div>
+        <p class="tq-walk-cap">Conceptual Mockup — Demonstration of the proposed service flow</p>
+      </div>
+    </section>
+
+    <!-- ===== Section 2: Design Process ===== -->
+    <section id="design-process" class="panel panel-design" aria-labelledby="design-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h2 id="design-title">Design Process</h2>
+      </div>
+
+      <div class="step-tabs" role="tablist" aria-label="Design process steps">
+        <button type="button" role="tab" id="step-tab-1" class="step-tab is-active" aria-selected="true"  aria-controls="step-panel-1">Step 1 — Empathize</button>
+        <button type="button" role="tab" id="step-tab-2" class="step-tab" aria-selected="false" aria-controls="step-panel-2" tabindex="-1">Step 2 — Define</button>
+        <button type="button" role="tab" id="step-tab-3" class="step-tab" aria-selected="false" aria-controls="step-panel-3" tabindex="-1">Step 3 — Ideate</button>
+        <button type="button" role="tab" id="step-tab-4" class="step-tab" aria-selected="false" aria-controls="step-panel-4" tabindex="-1">Step 4 — Business Strategy</button>
+        <button type="button" role="tab" id="step-tab-5" class="step-tab" aria-selected="false" aria-controls="step-panel-5" tabindex="-1">Step 5 — Pitch</button>
+      </div>
+
+      <div class="step-card">
+
+        <!-- ---------- Step 01: Empathize & Research ---------- -->
+        <div role="tabpanel" id="step-panel-1" class="step-panel" aria-labelledby="step-tab-1">
+          <span class="step-badge">Empathize &amp; Research</span>
+          <p class="step-desc">ร่วมกันกำหนดกลุ่มผู้ใช้งานและวิเคราะห์ความต้องการผ่าน Persona เพื่อทำความเข้าใจปัญหาและโอกาสในการปรับปรุงประสบการณ์ ตั้งแต่การจองคิวจนถึงการเข้ารับบริการ</p>
+
+          <div class="step-cols split-a">
+            <div class="col-left">
+              <h3 class="step-h">Research Activities</h3>
+              <ul class="dot-list">
+                <li>User Group Identification</li>
+                <li>Persona Development</li>
+                <li>Pain Point Analysis</li>
+                <li>Opportunity Analysis</li>
+              </ul>
+              <div class="btn-stack">
+                <a href="assets/thunq/personas.pdf" class="btn-pill btn-sm btn-site" target="_blank" rel="noopener noreferrer">
+                  View Personas
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9 15l6-6M10 9h5v5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-right">
+              <h3 class="step-h">Personas</h3>
+              <p class="persona-intro">สร้าง Persona 2 กลุ่มเพื่อเป็นตัวแทนผู้ใช้ที่มีบริบทแตกต่างกัน</p>
+              <div class="persona-row">
+                <div class="persona">
+                  <p class="persona-name">คุณกนกวรรณ อายุ 39 ปี</p>
+                  <span class="avatar">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                    <img src="assets/thunq/persona-kanokwan.png" alt="คุณกนกวรรณ" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <p class="persona-role">บุคลากรมหาวิทยาลัย</p>
+                </div>
+                <div class="persona">
+                  <p class="persona-name">คุณเจมส์ อายุ 20 ปี</p>
+                  <span class="avatar">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="24" r="9" /><path d="M13 52c0-10 8.5-17 19-17s19 7 19 17" /></svg>
+                    <img src="assets/thunq/persona-james.png" alt="คุณเจมส์" loading="lazy" onerror="this.remove()" />
+                  </span>
+                  <p class="persona-role">นักศึกษาปริญญาตรี</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 02: Define Opportunities ---------- -->
+        <div role="tabpanel" id="step-panel-2" class="step-panel" aria-labelledby="step-tab-2" hidden>
+          <span class="step-badge">Define Opportunities</span>
+          <p class="step-desc">หลังจากวิเคราะห์ปัญหาและความต้องการของผู้ใช้งาน รวมถึงข้อจำกัดในการบริหารจัดการคิวของคลินิก จึงนำปัญหาเหล่านี้มาแปลงเป็นโอกาสในการออกแบบ Design Opportunity เพื่อกำหนดแนวทางพัฒนาบริการที่ตอบโจทย์ทั้งผู้รับบริการและเจ้าหน้าที่</p>
+
+          <div class="tq-tech-body">
+            <h3 class="step-h">Core Technology</h3>
+            <div class="tq-tech-grid">
+              <div class="tq-tech-card">
+                <h4>Proactive LINE Automation</h4>
+                <p>จองและจัดการคิวได้ตลอด 24 ชม. ผ่าน LINE โดยไม่ต้องโหลดแอปเพิ่ม</p>
+              </div>
+              <div class="tq-tech-card">
+                <h4>Smart Quota Allocation</h4>
+                <p>จับคู่ตารางแพทย์พร้อมแบ่งโควตา Online 60% / Walk-in 40% และระบบ Auto-Lock ป้องกันคิวชน</p>
+              </div>
+              <div class="tq-tech-card">
+                <h4>AI Symptom Analysis</h4>
+                <p>ซักประวัติและคัดกรองระดับความเร่งด่วนเบื้องต้นด้วย AI ก่อนจ่ายคิว</p>
+              </div>
+              <div class="tq-tech-card">
+                <h4>Auto-Reschedule &amp; Reminder</h4>
+                <p>แจ้งเตือนล่วงหน้าและดึง Waiting List เสียบแทนอัตโนมัติเมื่อมีการยกเลิก</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 03: Ideate & Prototype ---------- -->
+        <div role="tabpanel" id="step-panel-3" class="step-panel" aria-labelledby="step-tab-3" hidden>
+          <span class="step-badge">Ideate &amp; Prototype</span>
+          <p class="step-desc">นำ Design Opportunities มาพัฒนาเป็นแนวคิดการให้บริการผ่าน LINE Chatbot โดยร่วมกันออกแบบลำดับการใช้งานและจัดทำ Prototype เพื่อแสดงหน้าจอและการทำงานที่เสนอไว้</p>
+
+          <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Prototype screens">
+            <button type="button" class="car-arrow car-prev" aria-label="Previous images">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+
+            <div class="car-track" tabindex="0" role="region" aria-label="Prototype images, scrollable" data-lb-group>
+              <div class="slide" data-label="01"><img src="assets/thunq/proto-01.png" alt="ThunQ prototype screen 01" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="02"><img src="assets/thunq/proto-02.png" alt="ThunQ prototype screen 02" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="03"><img src="assets/thunq/proto-03.png" alt="ThunQ prototype screen 03" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="04"><img src="assets/thunq/proto-04.png" alt="ThunQ prototype screen 04" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="05"><img src="assets/thunq/proto-05.png" alt="ThunQ prototype screen 05" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="06"><img src="assets/thunq/proto-06.png" alt="ThunQ prototype screen 06" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="07"><img src="assets/thunq/proto-07.png" alt="ThunQ prototype screen 07" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="08"><img src="assets/thunq/proto-08.png" alt="ThunQ prototype screen 08" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="09"><img src="assets/thunq/proto-09.png" alt="ThunQ prototype screen 09" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="10"><img src="assets/thunq/proto-10.png" alt="ThunQ prototype screen 10" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="11"><img src="assets/thunq/proto-11.png" alt="ThunQ prototype screen 11" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="12"><img src="assets/thunq/proto-12.png" alt="ThunQ prototype screen 12" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="13"><img src="assets/thunq/proto-13.png" alt="ThunQ prototype screen 13" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="14"><img src="assets/thunq/proto-14.png" alt="ThunQ prototype screen 14" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="15"><img src="assets/thunq/proto-15.png" alt="ThunQ prototype screen 15" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="16"><img src="assets/thunq/proto-16.png" alt="ThunQ prototype screen 16" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+              <div class="slide" data-label="17"><img src="assets/thunq/proto-17.png" alt="ThunQ prototype screen 17" draggable="false" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+
+            <button type="button" class="car-arrow car-next" aria-label="Next images">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+
+            <div class="car-bar" aria-hidden="true"><span class="car-thumb"></span></div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 04: Business Strategy ---------- -->
+        <div role="tabpanel" id="step-panel-4" class="step-panel" aria-labelledby="step-tab-4" hidden>
+          <span class="step-badge">Business Strategy</span>
+          <p class="step-desc">นอกจากการออกแบบบริการ ทีมยังร่วมกันพัฒนา Business Model เพื่อกำหนดแนวทางการสร้างรายได้และการดำเนินธุรกิจ โดยมุ่งเน้นรูปแบบ SaaS ที่สามารถให้บริการแก่คลินิกทันตกรรมได้อย่างต่อเนื่อง พร้อมจัดทำ Pitch Deck เพื่อสื่อสารแนวคิด รูปแบบธุรกิจ และความเป็นไปได้ของโครงการสำหรับการแข่งขัน</p>
+
+          <div class="tq-biz-tabs" role="tablist" aria-label="Business strategy aspects">
+            <button type="button" role="tab" id="biz-tab-1" class="tq-biz-tab is-active" aria-selected="true"  aria-controls="biz-panel-1">SaaS Revenue Model</button>
+            <button type="button" role="tab" id="biz-tab-2" class="tq-biz-tab" aria-selected="false" aria-controls="biz-panel-2" tabindex="-1">Cost Structure</button>
+            <button type="button" role="tab" id="biz-tab-3" class="tq-biz-tab" aria-selected="false" aria-controls="biz-panel-3" tabindex="-1">3 — Year Break-even</button>
+            <button type="button" role="tab" id="biz-tab-4" class="tq-biz-tab" aria-selected="false" aria-controls="biz-panel-4" tabindex="-1">4 — Dimensional Impact</button>
+          </div>
+
+          <!-- Sub-tab 1: SaaS Revenue Model -->
+          <div role="tabpanel" id="biz-panel-1" class="tq-biz-panel step-panel" aria-labelledby="biz-tab-1">
+            <h4 class="tq-biz-title">SaaS Revenue Model</h4>
+            <div class="tq-biz-cols">
+              <div class="tq-biz-card">
+                <h5>กำหนดค่าแรกเข้า</h5>
+                <div class="tq-biz-hr" aria-hidden="true"></div>
+                <p class="tq-biz-price">39,900 บาท/แห่ง</p>
+                <ul class="tq-biz-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>ติดตั้งระบบ</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>เชื่อมฐานข้อมูลคลินิก</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>ดูแลตลอดปีแรก</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="tq-biz-card">
+                <h5>ค่าสมาชิกต่อเนื่อง</h5>
+                <div class="tq-biz-hr" aria-hidden="true"></div>
+                <div class="tq-biz-tiers">
+                  <div class="tq-biz-tier">
+                    <span>รายเดือน</span>
+                    <strong>1,490 บาท/แห่ง</strong>
+                  </div>
+                  <div class="tq-biz-tier">
+                    <span>รายปี <span class="tq-biz-save">ประหยัดกว่า 11%</span></span>
+                    <strong>15,900 บาท/แห่ง</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-tab 2: Cost Structure -->
+          <div role="tabpanel" id="biz-panel-2" class="tq-biz-panel step-panel" aria-labelledby="biz-tab-2" hidden>
+            <h4 class="tq-biz-title">Cost Structure</h4>
+            <div class="tq-biz-cols">
+              <div class="tq-biz-card">
+                <h5>ต้นทุนแปรผัน</h5>
+                <div class="tq-biz-hr" aria-hidden="true"></div>
+                <p class="tq-biz-price">6,000 บาท/คลินิก/ปี</p>
+                <p class="tq-biz-sub">แปรผันตามจำนวนคลินิกที่เปิดใช้งาน</p>
+              </div>
+
+              <div class="tq-biz-card">
+                <h5>ต้นทุนคงที่</h5>
+                <div class="tq-biz-hr" aria-hidden="true"></div>
+                <p class="tq-biz-sub">ครอบคลุมด้านระบบโครงสร้างพื้นฐาน และการวางแผนขยายทีมงานเพื่อรองรับการเติบโตของจำนวนคลินิกในระยะยาว</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-tab 3: 3-Year Break-even Milestone -->
+          <div role="tabpanel" id="biz-panel-3" class="tq-biz-panel step-panel" aria-labelledby="biz-tab-3" hidden>
+            <h4 class="tq-biz-title">3 — Year Break-even Milestone</h4>
+            <div class="tq-breakeven">
+              <div class="tq-be-item tq-be-y1">
+                <div class="tq-be-bar" aria-hidden="true"></div>
+                <div class="tq-be-info">
+                  <h5>ปีที่ 1 (Pilot)</h5>
+                  <p class="tq-be-clinics">+ 4 คลินิก</p>
+                  <p class="tq-be-rev">รายได้คาดการณ์ 223,200 บาท</p>
+                </div>
+              </div>
+
+              <div class="tq-be-item tq-be-y2">
+                <div class="tq-be-bar" aria-hidden="true"></div>
+                <div class="tq-be-info">
+                  <h5>ปีที่ 2 (SaaS 100%)</h5>
+                  <p class="tq-be-clinics">+ 10 คลินิก</p>
+                  <p class="tq-be-rev">รายได้คาดการณ์ 621,600 บาท</p>
+                </div>
+              </div>
+
+              <div class="tq-be-item tq-be-y3">
+                <div class="tq-be-bar" aria-hidden="true"></div>
+                <div class="tq-be-info">
+                  <h5>ปีที่ 3 (Break-even)</h5>
+                  <p class="tq-be-clinics">ถึงจุดคุ้มทุนที่ + 32 คลินิก</p>
+                  <p class="tq-be-rev">รายได้คาดการณ์ 1,785,600 บาท</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-tab 4: 4-Dimensional Impact -->
+          <div role="tabpanel" id="biz-panel-4" class="tq-biz-panel step-panel" aria-labelledby="biz-tab-4" hidden>
+            <h4 class="tq-biz-title">4 — Dimensional Impact</h4>
+            <div class="tq-impact-grid">
+              <div class="tq-impact-card">ผู้รับบริการ</div>
+              <div class="tq-impact-card">เจ้าหน้าที่และทันตแพทย์</div>
+              <div class="tq-impact-card">การบริหารจัดการคลินิก</div>
+              <div class="tq-impact-card">โอกาสสำหรับนักลงทุน</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- Step 05: Pitch & Iterate ---------- -->
+        <div role="tabpanel" id="step-panel-5" class="step-panel" aria-labelledby="step-tab-5" hidden>
+          <span class="step-badge">Pitch &amp; Iterate</span>
+          <p class="step-desc">นำเสนอแนวคิดและแผนธุรกิจต่อคณะกรรมการ พร้อมรับข้อเสนอแนะเกี่ยวกับความเป็นไปได้ในการดำเนินธุรกิจ จากนั้นนำ Feedback มาวิเคราะห์และปรับปรุง Business Model และ Pitch Deck ใน 4 ประเด็นสำคัญ</p>
+
+          <div class="tq-fb-wrap">
+            <div class="tq-fb-head">
+              <div class="tq-fb-th">Feedback</div>
+              <div class="tq-fb-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </div>
+              <div class="tq-fb-th">Action Taken</div>
+            </div>
+
+            <div class="tq-fb-row">
+              <div class="tq-fb-cell">การจัดการคิวออนไลน์และ Walk-in</div>
+              <div class="tq-fb-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </div>
+              <div class="tq-fb-cell">เพิ่ม Smart Quota Allocation สัดส่วน 60:40 และ Auto-Lock</div>
+            </div>
+
+            <div class="tq-fb-row">
+              <div class="tq-fb-cell">ค่าใช้จ่ายเริ่มต้นของระบบ</div>
+              <div class="tq-fb-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </div>
+              <div class="tq-fb-cell">ปรับรูปแบบรายได้เป็น SaaS เพื่อลดภาระค่าใช้จ่ายเริ่มต้น</div>
+            </div>
+
+            <div class="tq-fb-row">
+              <div class="tq-fb-cell">โครงสร้างต้นทุนและจุดคุ้มทุน</div>
+              <div class="tq-fb-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </div>
+              <div class="tq-fb-cell">ปรับแผนด้วยแนวคิด Lean Startup และกำหนดเป้าหมาย 32 คลินิกในปีที่ 3</div>
+            </div>
+
+            <div class="tq-fb-row">
+              <div class="tq-fb-cell">แผนการลงทุน</div>
+              <div class="tq-fb-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </div>
+              <div class="tq-fb-cell">เพิ่มข้อเสนอ Seed Funding จำนวน 2 ล้านบาท แลกกับหุ้น 10%</div>
+            </div>
+          </div>
+
+          <p class="tq-fb-note">การปรับปรุงดังกล่าวช่วยให้ข้อเสนอทางธุรกิจมีรายละเอียดชัดเจนขึ้น ทั้งด้านการจัดการบริการ รูปแบบรายได้ การควบคุมต้นทุน และแผนการเติบโต</p>
+        </div>
+
+      </div><!-- /.step-card -->
+    </section>
+
+    <!-- ===== Section 3: Key Features & UX Decisions ===== -->
+    <section id="key-features" class="panel panel-feat" aria-labelledby="features-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h2 id="features-title">Key Features &amp; UX Decisions</h2>
+      </div>
+
+      <div class="feat-tabs" role="tablist" aria-label="Key features">
+        <button type="button" role="tab" id="feat-tab-1" class="feat-tab is-active" aria-selected="true" aria-controls="feat-panel-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+          <span class="feat-txt"><b>Feature 1</b><small>LINE Chatbot Booking</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-2" class="feat-tab" aria-selected="false" aria-controls="feat-panel-2" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.8"/></svg></span>
+          <span class="feat-txt"><b>Feature 2</b><small>AI Symptom Screening</small></span>
+        </button>
+        <button type="button" role="tab" id="feat-tab-3" class="feat-tab" aria-selected="false" aria-controls="feat-panel-3" tabindex="-1">
+          <span class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span class="feat-txt"><b>Feature 3</b><small>Real-time Queue Tracking</small></span>
+        </button>
+      </div>
+
+      <div class="feat-card">
+        <!-- Feature 1 -->
+        <div role="tabpanel" id="feat-panel-1" class="step-panel" aria-labelledby="feat-tab-1">
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 1 — LINE Chatbot Booking</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>จองคิวครบจบใน LINE:</b> ลดอุปสรรคการเดินทางมาจองหน้างานในเวลาทำการ ให้ผู้ใช้เข้าถึงบริการได้ผ่าน Rich Menu โดยไม่ต้องดาวน์โหลดแอปเพิ่ม</li>
+                <li><b>ขั้นตอนชัดเจน:</b> เลือกง่ายในไม่กี่คลิก รองรับการเลือกบริการ ปฏิทินแยกสีคิวว่าง/เต็ม เลือกช่วงเวลา และกรอกข้อมูลยืนยันเพื่อรับ E-Ticket ทันที</li>
+                <li><b>ลดภาระทั้งสองฝั่ง:</b> ช่วยให้ผู้รับบริการวางแผนเวลาได้สะดวกขึ้น พร้อมลดภาระงานรับสายและจัดการคิวหน้าเคาน์เตอร์ของเจ้าหน้าที่</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Convenient Booking</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Accessible Service</li>
+              </ul>
+            </div>
+            <div class="tq-shots" data-lb-group>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f1-1"><img src="assets/thunq/f1-1.png" alt="LINE Chatbot Booking screen 1" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f1-2"><img src="assets/thunq/f1-2.png" alt="LINE Chatbot Booking screen 2" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f1-3"><img src="assets/thunq/f1-3.png" alt="LINE Chatbot Booking screen 3" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div role="tabpanel" id="feat-panel-2" class="step-panel" aria-labelledby="feat-tab-2" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 2 — AI Symptom Screening</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>คัดกรองอาการเบื้องต้นด้วย AI:</b> ทำหน้าที่เสมือนผู้ช่วยซักประวัติ ให้ผู้ใช้เลือกจากอาการที่พบบ่อยหรือพิมพ์อาการเองได้ทันทีในแชต</li>
+                <li><b>ประเมินความเร่งด่วนพร้อมคำแนะนำ:</b> วิเคราะห์สาเหตุที่เป็นไปได้ ระบุระดับความเร่งด่วน ข้อควรปฏิบัติ และเชื่อมปุ่มจองคิวได้ทันที แต่ยังคงระบุชัดเจนว่าข้อมูลที่ให้ไม่ใช่การวินิจฉัยทางการแพทย์</li>
+                <li><b>จัดสรรคิวได้แม่นยำขึ้น:</b> ช่วยให้ผู้ป่วยตัดสินใจรับบริการได้ตรงจุด และช่วยให้คลินิกประเมินลักษณะอาการกับระยะเวลาการรักษาล่วงหน้าได้ดีขึ้น</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>AI-Assisted Screening</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Personalized Service</li>
+              </ul>
+            </div>
+            <div class="tq-shots" data-lb-group>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f2-1"><img src="assets/thunq/f2-1.png" alt="AI Symptom Screening screen 1" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f2-2"><img src="assets/thunq/f2-2.png" alt="AI Symptom Screening screen 2" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f2-3"><img src="assets/thunq/f2-3.png" alt="AI Symptom Screening screen 3" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div role="tabpanel" id="feat-panel-3" class="step-panel" aria-labelledby="feat-tab-3" hidden>
+          <div class="feat-grid">
+            <span class="step-badge feat-head">Feature 3 — Real-time Queue Tracking</span>
+            <div class="feat-text">
+              <ul class="feat-desc feat-bullets">
+                <li><b>เช็กสถานะคิวสดได้ทุกที่:</b> แสดงหมายเลขคิวที่กำลังให้บริการ จำนวนคิวข้างหน้า และเวลารอโดยประมาณแบบ<br>เรียลไทม์</li>
+                <li><b>แจ้งเตือนอัตโนมัติพร้อมจัดการนัดได้เอง:</b> ส่งข้อความแจ้งเตือนเมื่อถึงคิว พร้อมปุ่มเลื่อนหรือยกเลิกนัด และดึงคิว Waiting List เสียบแทนอัตโนมัติเมื่อมีคิวว่าง</li>
+                <li><b>ลดความกังวลและอัตรา No-Show:</b> ขจัดความไม่แน่นอนระหว่างรอคอย ช่วยให้ผู้ป่วยไม่ต้องนั่งรอคิวนานและลดการสูญเสียโอกาสของคลินิก</li>
+              </ul>
+              <ul class="feat-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Real-Time Information</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reduced Uncertainty</li>
+              </ul>
+            </div>
+            <div class="tq-shots" data-lb-group>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f3-1"><img src="assets/thunq/f3-1.png" alt="Real-time Queue Tracking screen 1" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f3-2"><img src="assets/thunq/f3-2.png" alt="Real-time Queue Tracking screen 2" loading="lazy" onerror="this.remove()" /></div>
+              <div class="tq-shot" tabindex="0" role="button" aria-label="ขยายดูภาพ" data-label="f3-3"><img src="assets/thunq/f3-3.png" alt="Real-time Queue Tracking screen 3" loading="lazy" onerror="this.remove()" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 4: Outcomes & What I Learned ===== -->
+    <section id="outcomes" class="panel panel-out" aria-labelledby="outcomes-title">
+      <div class="panel-head">
+        <span class="step-num" aria-hidden="true">4</span>
+        <h2 id="outcomes-title">Outcomes &amp; What I Learned</h2>
+      </div>
+
+      <div class="out-stats tq-out-stats">
+        <div class="out-stat">
+          <strong class="out-num">Top 10/43</strong>
+          <h3 class="out-label">Hackathon Finalist</h3>
+          <p class="out-desc"><span>ผ่านเข้ารอบ 10 ทีมสุดท้าย</span><span>จากทั้งหมด 43 ทีม</span></p>
+        </div>
+        <div class="out-stat">
+          <strong class="out-num">60/40</strong>
+          <h3 class="out-label">Smart Quota System</h3>
+          <p class="out-desc"><span>จัดสรรคิว Online 60%</span><span>และ Walk-in 40%</span></p>
+        </div>
+        <div class="out-stat">
+          <strong class="out-num">32 Clinics</strong>
+          <h3 class="out-label">3-Year Break-even</h3>
+          <p class="out-desc"><span>เป้าหมายจุดคุ้มทุนภายใน</span><span>ระยะเวลา 3 ปี</span></p>
+        </div>
+      </div>
+
+      <div class="out-learn">
+        <span class="step-badge">What I Learned</span>
+        <ul class="out-checks">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>UX/UI Process</b> — เรียนรู้ว่า<strong>การออกแบบบริการต้องมองภาพรวมของประสบการณ์</strong> ไม่ใช่เพียงแก้ปัญหาของผู้ใช้งาน แต่ต้องคำนึงถึงกระบวนการทำงานของผู้ให้บริการด้วย เพื่อสร้างสมดุลระหว่างความสะดวกของผู้ป่วยและการบริหารจัดการของคลินิก</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Business Model &amp; Feasibility</b> — เข้าใจการเปลี่ยนแนวคิดให้เป็นโมเดลธุรกิจที่มีความเป็นไปได้ ผ่านการวางแผนรายได้ วิเคราะห์ต้นทุน และกำหนดเป้าหมายจุดคุ้มทุน ซึ่งช่วยให้<strong>มองเห็นความสำคัญของการออกแบบระบบควบคู่ไปกับความยั่งยืนทางธุรกิจ</strong></p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="m7 12.5 3.4 3.4L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p><b>Pitching &amp; Iteration</b> — พัฒนา<strong>ทักษะการสื่อสารแนวคิดผ่าน Pitch Deck และการนำเสนอ</strong> พร้อมเรียนรู้การรับ Feedback จากคณะกรรมการมาวิเคราะห์และปรับปรุงข้อเสนอทางธุรกิจให้ชัดเจนและสมเหตุสมผลมากขึ้น</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Next & Previous Project ===== -->
+    <nav class="next-project" aria-label="Project navigation">
+      <div class="next-bar">
+        <span class="next-label">Open Next Folder</span>
+        <a href="#" class="next-top">Back To Top
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+      <a href="kiosk-wayfinding.html" class="next-card" data-theme="periwinkle">
+        <div class="next-text">
+          <h3>Kiosk Wayfinding</h3>
+          <p>Helping visitors navigate buildings through an intuitive interactive wayfinding system</p>
+        </div>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </span>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+
+      <div class="prev-bar">
+        <span class="next-label">Open Previous Folder</span>
+      </div>
+      <a href="promptplan.html" class="next-card is-prev" data-theme="mint" data-reveal>
+        <span class="next-arrow" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+        </span>
+        <div class="next-text">
+          <h3>PromptPlan</h3>
+          <p>Turning natural-language requests into structured schedules with AI</p>
+        </div>
+        <span class="next-handle" aria-hidden="true"></span>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo">Panchaporn<span>.</span></a>
+        <p class="footer-tagline">Always open to new opportunities in UX/UI and Web Design.</p>
+
+        <div class="footer-actions">
+          <div class="email-pill">
+            <span id="email-text">panchaporn0611@gmail.com</span>
+            <button type="button" class="copy-btn" id="copy-email">Copy</button>
+          </div>
+          <a href="images/resume.pdf" class="btn-outline" target="_blank" rel="noopener">
+            My Resume
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12h8M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Navigation</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About Me</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Panchaporn. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="tq-lightbox" id="tq-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="tq-lb-btn tq-lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button type="button" class="tq-lb-btn tq-lb-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <img class="tq-lb-img" src="" alt="" />
+    <button type="button" class="tq-lb-btn tq-lb-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <span class="tq-lb-count" aria-live="polite"></span>
+  </div>
+
+  <script src="project.js" defer></script>
+</body>
+</html>
